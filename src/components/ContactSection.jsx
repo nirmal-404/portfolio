@@ -7,7 +7,7 @@ import { useState } from "react";
 import emailjs from '@emailjs/browser';
 import { ENV_VARS } from '../config/envConfig';
 
-const ContactSection = () => {
+const ContactSection = ({ isDialog = false }) => {
 
     const [isSubmitting, setIsSubmitting] = useState(false);
     const { toast } = useToast();
@@ -59,7 +59,7 @@ const ContactSection = () => {
 
 
     return (
-        <section id="contact" className="py-24 px-4 relative bg-secondary/30">
+        <section id={isDialog ? "contact-modal" : "contact"} className="py-24 px-4 relative bg-secondary/30">
             <div className="container mx-auto max-w-5xl">
                 <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
                     Get In <span className="text-primary"> Touch</span>

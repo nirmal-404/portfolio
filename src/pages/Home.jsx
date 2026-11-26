@@ -5,7 +5,6 @@ import StraBackground from '@/components/StraBackground';
 import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
 import AboutSection from '@/components/AboutSection';
-import AboutPreview from '@/components/AboutPreview';
 import SkillsSection from '@/components/SkillsSection';
 import EducationSection from '@/components/EducationSection';
 import ExperienceSection from '@/components/ExperienceSection';
@@ -23,36 +22,54 @@ export default function Home() {
   const hashTarget = hash.replace(/^#/, '');
   const targetFromPath = pathParts[0] || 'home';
   const target = hashTarget || targetFromPath;
-  const aboutSection = hashTarget || (pathParts[0] === 'about' ? pathParts[1] : '');
-  const isAboutTarget = pathParts[0] === 'about' || hashTarget === 'about' || hashTarget.startsWith('about/');
-  const view = ['work', 'projects'].includes(pathParts[0]) || ['work', 'projects'].includes(hashTarget) ? 'work' : isAboutTarget ? 'about' : 'home';
+  const isAboutTarget = pathParts[0] === 'about';
+  const view = ['work', 'projects'].includes(pathParts[0]) ? 'work' : isAboutTarget ? 'about' : 'home';
   const contact = useRef(null),
     main = useRef(null),
     initial = useRef(true);
-  const openContact = () => contact.current?.showModal();
+
+  const openContact = () => {
+    const inlineContact = document.getElementById('contact');
+    if (inlineContact && view === 'home') {
+      inlineContact.scrollIntoView({ behavior: 'smooth' });
+    } else {
+      contact.current?.showModal();
+    }
+  };
 
   useLayoutEffect(() => {
-    if (target === 'contact') {
-      openContact();
+    if (hashTarget === 'contact') {
+      const contactEl = document.getElementById('contact');
+      if (contactEl) {
+        contactEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      } else {
+        contact.current?.showModal();
+      }
       return;
     }
-    const section = (pathname === '/about' || pathname.startsWith('/about/')) && aboutSection
-      ? document.getElementById(aboutSection)
-      : null;
-    if (section) {
-      section.scrollIntoView({ behavior: 'instant', block: 'start' });
-    } else {
-      window.scrollTo({
-        top: 0,
-        behavior: 'instant'
+
+    if (hashTarget) {
+      const targetElement = document.getElementById(hashTarget);
+      if (targetElement) {
+        targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
+    }
+
+    // Default scroll to top on page change
+    window.scrollTo({
+      top: 0,
+      behavior: 'instant'
+    });
+
+    if (!initial.current && main.current) {
+      main.current.focus({
+        preventScroll: true
       });
     }
-    if (!initial.current) main.current.focus({
-      preventScroll: true
-    });
     initial.current = false;
-    document.title = view[0].toUpperCase() + view.slice(1) + ' · Nirmal Perera';
-  }, [hash, target, view, pathname, aboutSection]);
+    document.title = (view[0].toUpperCase() + view.slice(1)) + ' · Nirmal Perera | Software Engineer';
+  }, [hash, target, view, pathname, hashTarget]);
 
   return (
     <div className="portfolio-app min-h-screen bg-background text-foreground overflow-x-hidden">
@@ -65,8 +82,10 @@ export default function Home() {
       </main>
       <Footer />
       <dialog ref={contact} className="portfolio-dialog contact-dialog" aria-label="Get in touch">
-        <button className="dialog-close" aria-label="Close contact" onClick={() => contact.current.close()}><X /></button>
-        <ContactSection />
+        <button className="dialog-close" aria-label="Close contact" onClick={() => contact.current?.close()}>
+          <X size={18} />
+        </button>
+        <ContactSection isDialog />
       </dialog>
     </div>
   );
@@ -74,7 +93,17 @@ export default function Home() {
 
 export function HomePage() {
   const { onContact } = useOutletContext();
-  return <><HeroSection onContact={onContact} /><AboutPreview /><ProjectsSection featured /></>;
+  return (
+    <>
+      <HeroSection onContact={onContact} />
+      <ExperienceSection />
+      <ProjectsSection featured />
+      <SkillsSection />
+      <EducationSection />
+      <CertificationsSection />
+      <ContactSection />
+    </>
+  );
 }
 
 export function WorkPage() {
@@ -90,6 +119,7 @@ export function AboutPage() {
       <SkillsSection />
       <EducationSection />
       <CertificationsSection />
+      <ContactSection />
     </div>
   );
 }

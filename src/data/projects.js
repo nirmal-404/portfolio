@@ -1,290 +1,314 @@
 const projects = [
     {
-        id: 26,
-        title: "NCR Solutions",
-        description: "Portfolio of NCR Solutions assignments, software solutions, and digital projects developed for business and operational needs.",
-        image: "/projects/26_ncrsolutions.png",
-        tags: ["NCR Solutions", "Assignments", "Software Solutions", "Web Apps", "Business Systems"],
+        id: 24,
+        title: "HealthSense AI",
+        description: "A comprehensive hospital management system featuring an AI-powered symptom checker, interactive triage, and microservices architecture.",
+        image: "/projects/24_HealthSenseAI.png",
+        tags: ["React", "LangGraph", "Microservices", "Docker", "Kubernetes", "Node.js", "Firebase", "Tailwind CSS"],
+        category: "AI & Full-Stack",
+        featured: true,
         urls: [
-            { type: "external", href: "https://ncrsolutions.vercel.app" }
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/HealthSenseAI" },
         ]
     },
     {
-        id: 24,
-        title: "HealthSense AI",
-        description: "A hospital management system with an AI-powered symptom checker.",
-        image: "/projects/24_HealthSenseAI.png",
-        tags: ["React", "Microservices", "LangGraph", "Tailwind CSS", "Firebase", "Node.js", "Docker", "Kubernetes"],
+        id: 19,
+        title: "Patient Management System",
+        description: "Enterprise-grade microservices REST API with Spring Boot, Apache Kafka event streaming, gRPC inter-service communication, and PostgreSQL persistence.",
+        image: "/projects/19_patient-management.png",
+        tags: ["Java", "Spring Boot", "Microservices", "Kafka", "gRPC", "Protobuf", "PostgreSQL", "LocalStack"],
+        category: "Backend & Systems",
+        featured: true,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/HealthSenseAI" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/springboot-patient-managemnt-system" }
+        ]
+    },
+    {
+        id: 15,
+        title: "FitTrack Microservices",
+        description: "Distributed fitness tracking ecosystem with Eureka discovery, Keycloak IAM, RabbitMQ messaging, and Gemini AI-driven health recommendations.",
+        image: "/projects/15_fit-tack.png",
+        tags: ["Spring Boot", "Eureka", "Keycloak", "RabbitMQ", "Gemini AI", "PostgreSQL", "MongoDB", "Spring Cloud"],
+        category: "Backend & Systems",
+        featured: true,
+        urls: [
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/springboot-microservices" },
         ]
     },
     {
         id: 23,
         title: "EcoShore",
-        description: "A waste management platform with beach cleanup event management.",
+        description: "A community waste management & beach cleanup coordination platform with role-based auth, volunteer tracking, and interactive event scheduling.",
         image: "/projects/23_Ecoshore.png",
-        tags: ["React", "shadcn/ui", "Tailwind CSS", "Redux", "Firebase", "Node.js", "JWT", "MongoDB"],
+        tags: ["React", "Node.js", "MongoDB", "Redux", "Firebase", "JWT", "Tailwind CSS", "shadcn/ui"],
+        category: "Full-Stack",
+        featured: true,
         urls: [
-            { module: "(FE)", type: "github", href: "https://github.com/nirmal-404/EcoShore-Frontend" },
-            { module: "(BE)", type: "github", href: "https://github.com/nirmal-404/EcoShore-Backend" }
+            { module: "(FE)", type: "github", label: "Frontend Code", href: "https://github.com/nirmal-404/EcoShore-Frontend" },
+            { module: "(BE)", type: "github", label: "Backend Code", href: "https://github.com/nirmal-404/EcoShore-Backend" }
         ]
     },
-    // 22. Chat app
-    {
-        id: 22,
-        title: "Chat App",
-        description: "A real-time chat application with secure user-to-user messaging using Socket.IO and MongoDB.",
-        image: "/projects/22_chat-app.png",
-        tags: ["React", "daisyUI", "Tailwind CSS", "Zustand", "Socket.IO", "Node.js", "JWT", "MongoDB"],
-        urls: [
-            { type: "github", href: "https://github.com/nirmal-404/ChatApp" } // Replace with correct link if different
-        ]
-    },
-
-    // 21. Feastr mobile app
-    {
-        id: 21,
-        title: "Feastr Mobile App",
-        description: "A cross-platform mobile application built with React Native.",
-        image: "/projects/21_feastr.jpg",
-        tags: ["React Native", "Appwrite", "Sentry", "Zustand", "NativeWind", "Expo", "Mobile App",],
-        urls: [
-            { type: "github", href: "https://github.com/nirmal-404/Feastr" }
-        ]
-    },
-    // 20. Restaurant POS desktop app
-    {
-        id: 20,
-        title: "Restaurant POS Desktop App",
-        description: "An offline point-of-sale desktop app built with .NET MAUI, XAML, and SQLite for Windows and macOS.",
-        image: "/projects/20_restarent-pos.png",
-        tags: [".NET MAUI", "XAML", "SQLite", "C#", "Desktop App", "Cross-Platform",],
-        urls: [
-            { type: "github", href: "https://github.com/nirmal-404/Resturant-POS-.NET" }
-        ]
-    },
-    // 19. Patient management system
-    {
-        id: 19,
-        title: "Patient Management System",
-        description: "A microservices-based REST API built with Spring Boot.",
-        image: "/projects/19_patient-management.png",
-        tags: ["Java", "Spring Boot", "Microservices", "Kafka", "PostgreSQL", "gRPC", "Protobuf", "LocalStack"],
-        urls: [
-            { type: "github", href: "https://github.com/nirmal-404/springboot-patient-managemnt-system" }
-        ]
-    },
-    // 18. Asset management
     {
         id: 18,
         title: "Asset Management System",
-        description: "An asset management system where users submit assets for admin approval and purchase.",
+        description: "End-to-end asset procurement lifecycle platform with multi-tier approval workflows, Cloudinary digital asset management, Drizzle ORM, and PayPal billing.",
         image: "/projects/18_asset-management.png",
-        tags: ["Next.js", "PostgreSQL", "Cloudinary", "Drizzle", "shadcn/ui", "Better Auth", "React", "PayPal"],
+        tags: ["Next.js", "PostgreSQL", "Drizzle ORM", "Better Auth", "Cloudinary", "PayPal", "shadcn/ui", "React"],
+        category: "Full-Stack",
+        featured: true,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/asset-manger" }
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/asset-manger" }
         ]
     },
-    // 17. Next.js blog
     {
-        id: 17,
-        title: "Blog Application",
-        description: "A blogging platform where users can create, edit, delete, and read posts.",
-        image: "/projects/17_nextjs-blog.png",
-        tags: ["Next.js", "Zustand", "Drizzle", "shadcn/ui", "Better Auth", "React",],
+        id: 21,
+        title: "Feastr Mobile App",
+        description: "Cross-platform food discovery and order management mobile app built with React Native, Expo, Appwrite BaaS, and Sentry telemetry.",
+        image: "/projects/21_feastr.jpg",
+        tags: ["React Native", "Expo", "Appwrite", "Zustand", "NativeWind", "Sentry", "Mobile"],
+        category: "Mobile & Desktop",
+        featured: true,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/nextjs-blog" }
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/Feastr" }
         ]
     },
-    // 16. Finance tracker
+    {
+        id: 26,
+        title: "NCR Solutions",
+        description: "Production software solutions, client showcases, and operational digital projects developed for business automation needs.",
+        image: "/projects/26_ncrsolutions.png",
+        tags: ["React", "Web Apps", "Business Systems", "Tailwind CSS", "Vercel"],
+        category: "Full-Stack",
+        featured: false,
+        urls: [
+            { type: "external", label: "Live Demo", href: "https://ncrsolutions.vercel.app" }
+        ]
+    },
+    {
+        id: 22,
+        title: "Real-time Chat App",
+        description: "Instant messaging application featuring real-time websockets, online presence tracking, secure JWT authentication, and MongoDB persistence.",
+        image: "/projects/22_chat-app.png",
+        tags: ["React", "Socket.IO", "Node.js", "MongoDB", "Zustand", "Tailwind CSS", "daisyUI"],
+        category: "Full-Stack",
+        featured: false,
+        urls: [
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/ChatApp" }
+        ]
+    },
     {
         id: 16,
-        title: "Finance Tracker",
-        description: "A cross-platform app for managing personal finances.",
+        title: "Finance Tracker Mobile",
+        description: "Personal finance and budgeting mobile app with clerk authentication, Upstash Redis caching, and Railway PostgreSQL database.",
         image: "/projects/16_finance-tracker.png",
-        tags: ["React Native", "Expo", "Node.js", "Upstash", "Clerk", "PostgreSQL", "Railway"],
+        tags: ["React Native", "Expo", "Node.js", "Upstash Redis", "Clerk", "PostgreSQL", "Railway"],
+        category: "Mobile & Desktop",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/Finance-Tracker-React-Native" },
-            { type: "resource", href: "https://expo.dev/accounts/nirmalperera/projects/mobile/builds/7c9baa78-a09e-4e8e-b674-a1d77018c855" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/Finance-Tracker-React-Native" },
+            { type: "resource", label: "Expo Build", href: "https://expo.dev/accounts/nirmalperera/projects/mobile/builds/7c9baa78-a09e-4e8e-b674-a1d77018c855" },
         ]
     },
-    // 15. Fitness microservices
     {
-        id: 15,
-        title: "FitTrack",
-        description: "Tracks fitness data with PostgreSQL and MongoDB, and uses Gemini AI to provide personalized tips and recommendations.",
-        image: "/projects/15_fit-tack.png",
-        tags: ["Spring Boot", "Eureka", "Keycloak", "Spring Cloud", "RabbitMQ", "PostgreSQL", "MongoDB", "Gemini"],
+        id: 20,
+        title: "Restaurant POS Desktop App",
+        description: "High-performance offline-first point-of-sale desktop application built with .NET MAUI, XAML, and SQLite for Windows and macOS.",
+        image: "/projects/20_restarent-pos.png",
+        tags: [".NET MAUI", "C#", "XAML", "SQLite", "Desktop App"],
+        category: "Mobile & Desktop",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/springboot-microservices" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/Resturant-POS-.NET" }
         ]
     },
-    // 14. AI-Powered Canvas
     {
         id: 14,
-        title: "AI-Powered Canvas",
-        description: "An AI-powered canvas that solves equations and recognizes drawings using the Gemini API.",
+        title: "AI-Powered Math Canvas",
+        description: "Interactive visual canvas that recognizes handwritten equations, diagrams, and sketches and solves them in real-time using Gemini Vision API.",
         image: "/projects/14_ai-canvas.png",
-        tags: ["React", "Tailwind CSS", "TypeScript", "Python", "AI", "Gemini", "Full-Stack"],
+        tags: ["React", "TypeScript", "Python", "Gemini API", "Tailwind CSS", "AI"],
+        category: "AI & Full-Stack",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/AI-Powered-Handwriting-processor" },
-            // { type: "external", href: "https://ai-powered-handwriting-processor.vercel.app" },
-
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/AI-Powered-Handwriting-processor" }
         ]
     },
-    // 13. MERN stack e-commerce platform
     {
         id: 13,
-        title: "Rasaa Agro Products",
-        description: "An e-commerce platform built with the MERN stack, with payment gateway and email service integrations.",
+        title: "Rasaa Agro E-Commerce",
+        description: "Full-stack e-commerce marketplace featuring product cataloging, cart checkout, payment gateway integration, and automated order confirmation emails.",
         image: "/projects/13_mern-ecommerce.png",
-        tags: ["MongoDB", "Express", "React", "Node.js", "Redux", "Tailwind CSS", "shadcn/ui", "Full-Stack"],
+        tags: ["MongoDB", "Express", "React", "Node.js", "Redux", "Tailwind CSS", "shadcn/ui"],
+        category: "Full-Stack",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/Rasaa-Spices" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/Rasaa-Spices" }
         ]
     },
-    // 12. Microservices REST API
     {
         id: 12,
         title: "Microservices REST API",
-        description: "A modular microservices REST API with Redis caching, rate limiting, and RabbitMQ messaging.",
+        description: "Modular social architecture with Redis caching layers, Token-Bucket rate limiting, and RabbitMQ asynchronous messaging.",
         image: "/projects/12_nodejs-microservices-backend.png",
-        tags: ["Node.js", "Express", "Redis", "Docker", "RabbitMQ", "Cloudinary", "Backend"],
+        tags: ["Node.js", "Express", "Redis", "Docker", "RabbitMQ", "Cloudinary"],
+        category: "Backend & Systems",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/node-concepts-IN/tree/main/social-media-microservice" }
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/node-concepts-IN/tree/main/social-media-microservice" }
         ]
     },
-    // 11. PostgreSQL REST API
     {
         id: 11,
-        title: "PostgreSQL REST API",
-        description: "A REST API built with PostgreSQL and Prisma ORM, monitored with Prometheus and Grafana.",
+        title: "PostgreSQL & Prisma API with Prometheus",
+        description: "Containerized REST API built with PostgreSQL and Prisma ORM, instrumented with Prometheus metric scraping and Grafana dashboards.",
         image: "/projects/11_docker-prisma-prometheus-graphan.png",
-        tags: ["PostgreSQL", "Prisma", "Prometheus", "Grafana", "Docker", "Backend"],
+        tags: ["PostgreSQL", "Prisma", "Prometheus", "Grafana", "Docker", "DevOps"],
+        category: "Backend & Systems",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/node-concepts-ad/tree/main/postgres/postgress-with-prisma" }
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/node-concepts-ad/tree/main/postgres/postgress-with-prisma" }
         ]
     },
-    // 10. PyQt5 GUI projects
+    {
+        id: 17,
+        title: "Modern Blog Platform",
+        description: "Full-stack publishing application with Markdown editor, optimistic UI updates, and server actions using Next.js and Drizzle.",
+        image: "/projects/17_nextjs-blog.png",
+        tags: ["Next.js", "React", "Zustand", "Drizzle", "shadcn/ui", "Better Auth"],
+        category: "Full-Stack",
+        featured: false,
+        urls: [
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/nextjs-blog" }
+        ]
+    },
     {
         id: 10,
-        title: "PyQt5 GUI Projects",
-        description: "A collection of desktop applications built with PyQt5, including a weather app, stopwatch, and digital clock.",
+        title: "PyQt5 Desktop Utility Suite",
+        description: "Suite of desktop GUI applications built in Python including an API-connected Weather radar, digital chronometer, and system task trackers.",
         image: "/projects/10_pyqt5-gui-projects.jpg",
-        tags: ["Python", "PyQt5", "OpenWeatherMap"],
+        tags: ["Python", "PyQt5", "OpenWeatherMap", "Desktop GUI"],
+        category: "Mobile & Desktop",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/python" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/python" }
         ]
     },
-    // 9. Java MVC e-commerce system
     {
         id: 9,
         title: "Java MVC E-Commerce System",
-        description: "An e-commerce application built with Java Servlets and JSP using the MVC architecture, styled with Tailwind CSS.",
+        description: "Architectural e-commerce system built with Java Servlets, JSP templates, MySQL, and Tailwind CSS following strict MVC design patterns.",
         image: "/projects/09_jsp-ecommerce.png",
-        tags: ["Java", "MVC", "Servlet", "JSP", "Tailwind CSS", "Full-Stack"],
+        tags: ["Java", "MVC", "Servlet", "JSP", "MySQL", "Tailwind CSS"],
+        category: "Backend & Systems",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/oop-group-project" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/oop-group-project" }
         ]
     },
-    // 8. Zombie shooter game
     {
         id: 8,
-        title: "Zombie Shooter Game",
-        description: "A 2D shooter game built with HTML, CSS, and JavaScript, inspired by The Last of Us Part I.",
+        title: "Zombie Shooter 2D Game",
+        description: "Interactive canvas-based 2D survival shooter game inspired by The Last of Us Part I with custom physics, wave logic, and score tracking.",
         image: "/projects/08_tlou-(-2.0).png",
-        tags: ["HTML", "CSS", "JavaScript"],
+        tags: ["JavaScript", "HTML5 Canvas", "CSS3", "Game Dev"],
+        category: "Foundations & Games",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/TLOU---2.0" },
-            { type: "external", href: "https://tlou-2-0.vercel.app" },
+            { type: "external", label: "Play Game", href: "https://tlou-2-0.vercel.app" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/TLOU---2.0" }
         ]
     },
-    // 7. Statistics calculator
     {
         id: 7,
-        title: "Statistics Calculator",
-        description: "Calculates the mean, median, mode, range, and variance of a data set.",
+        title: "Statistical Data Calculator",
+        description: "Web application calculating statistical metrics (mean, median, mode, variance, std deviation) with dynamic data visualization.",
         image: "/projects/07_statistical-calculator.png",
-        tags: ["HTML", "CSS", "JavaScript"],
+        tags: ["JavaScript", "HTML5", "CSS3", "Math"],
+        category: "Foundations & Games",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/statistical-calculator" },
-            { type: "external", href: "https://statistical-calculator.vercel.app/" },
+            { type: "external", label: "Live Demo", href: "https://statistical-calculator.vercel.app/" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/statistical-calculator" }
         ]
     },
-    // 6. Music player
     {
         id: 6,
-        title: "Music Player",
-        description: "A simple music player with controls to play, pause, skip, shuffle, and remove songs from a playlist.",
+        title: "Web Audio Music Player",
+        description: "Interactive music player application with audio controls, playlist management, shuffle/repeat states, and progress scrubber.",
         image: "/projects/06_music-player.png",
-        tags: ["HTML", "CSS", "JavaScript"],
+        tags: ["JavaScript", "HTML5 Audio", "CSS3"],
+        category: "Foundations & Games",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/music-player" },
-            { type: "external", href: "https://music-player-khaki-two.vercel.app" },
+            { type: "external", label: "Live Demo", href: "https://music-player-khaki-two.vercel.app" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/music-player" }
         ]
     },
-    // 5. Number sorter
     {
         id: 5,
-        title: "Number Sorter",
-        description: "A number-sorting program built with HTML, CSS, and JavaScript.",
+        title: "Algorithm Number Sorter",
+        description: "Visual number sorting utility demonstrating comparative algorithmic steps with instant visual sorting feedback.",
         image: "/projects/05_number-sorter.png",
-        tags: ["HTML", "CSS", "JavaScript"],
+        tags: ["JavaScript", "Algorithms", "CSS3"],
+        category: "Foundations & Games",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/number-sorting" },
-            { type: "external", href: "https://number-sorting-xi.vercel.app" },
+            { type: "external", label: "Live Demo", href: "https://number-sorting-xi.vercel.app" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/number-sorting" }
         ]
     },
-    // 4. Tic-Tac-Toe
     {
         id: 4,
-        title: "Tic-Tac-Toe",
-        description: "A Tic-Tac-Toe game built with HTML, CSS, and JavaScript, playable against the computer.",
+        title: "Interactive Tic-Tac-Toe",
+        description: "Classic Tic-Tac-Toe game playable against an intelligent computer opponent with win-condition checking and score keeping.",
         image: "/projects/04_tik-tac-toe.png",
-        tags: ["HTML", "CSS", "JavaScript"],
+        tags: ["JavaScript", "HTML5", "CSS3"],
+        category: "Foundations & Games",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/tic-tac-toe" },
-            { type: "external", href: "https://tic-tac-toe-nine-psi-14.vercel.app/" },
+            { type: "external", label: "Play Game", href: "https://tic-tac-toe-nine-psi-14.vercel.app/" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/tic-tac-toe" }
         ]
     },
-    // 3. Rock Paper Scissors
     {
         id: 3,
         title: "Rock Paper Scissors",
-        description: "A Rock Paper Scissors game playable against the computer.",
+        description: "Interactive browser game against randomized computer moves with round animations and score tracking.",
         image: "/projects/03_rock-paper-scissor.png",
-        tags: ["HTML", "CSS", "JavaScript"],
+        tags: ["JavaScript", "HTML5", "CSS3"],
+        category: "Foundations & Games",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/rock-paper-scissor" },
-            { type: "external", href: "https://rock-paper-scissor-smoky-delta.vercel.app" },
+            { type: "external", label: "Play Game", href: "https://rock-paper-scissor-smoky-delta.vercel.app" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/rock-paper-scissor" }
         ]
     },
-    // 2. Roman numeral converter
     {
         id: 2,
         title: "Roman Numeral Converter",
-        description: "Converts numbers to Roman numerals using HTML, CSS, and JavaScript.",
+        description: "Numerical string parser and converter translating integers to valid ancient Roman numeral strings.",
         image: "/projects/02_roman-number-converter.png",
-        tags: ["HTML", "CSS", "JavaScript"],
+        tags: ["JavaScript", "Algorithms", "HTML5"],
+        category: "Foundations & Games",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/decimal-to-roman-number-converter" },
-            { type: "external", href: "https://decimal-to-roman-number-converter.vercel.app/" },
+            { type: "external", label: "Live Demo", href: "https://decimal-to-roman-number-converter.vercel.app/" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/decimal-to-roman-number-converter" }
         ]
     },
-    // 1. Decimal-to-binary converter
     {
         id: 1,
-        title: "Decimal-to-Binary Converter",
-        description: "Converts decimal numbers to binary and animates the call stack during conversion.",
+        title: "Decimal to Binary Converter",
+        description: "Computer science learning tool illustrating recursion and call-stack animation during decimal-to-binary calculations.",
         image: "/projects/01_dec-to-bin-coverter.gif",
-        tags: ["HTML", "CSS", "JavaScript"],
+        tags: ["JavaScript", "Call Stack", "CSS Animation"],
+        category: "Foundations & Games",
+        featured: false,
         urls: [
-            { type: "github", href: "https://github.com/nirmal-404/Decimal-to-bincry-converter", },
-            { type: "external", href: "https://decimal-to-bincry-converter.vercel.app" }
+            { type: "external", label: "Live Demo", href: "https://decimal-to-bincry-converter.vercel.app" },
+            { type: "github", label: "Source Code", href: "https://github.com/nirmal-404/Decimal-to-bincry-converter" }
         ]
-    },
-]
+    }
+];
 
-
-export default projects
+export default projects;

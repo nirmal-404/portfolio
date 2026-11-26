@@ -15,26 +15,22 @@ const AboutSection = ({ onContact }) => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h3 className="text-2xl font-semibold">
-              Passionate Web Developer & Tech Creator
+              Software Engineer &amp; Systems Builder
             </h3>
             <p className="text-muted-foreground">
-              With 3+ years of experience in web development,
-              I specialize in creating responsive, accessible, and
-              performant web applications using modern technologies.
+              Software Engineering undergraduate at SLIIT with enterprise internship experience at Atlato Pty Ltd.
+              I specialize in architecting scalable microservices, event-driven pipelines (Kafka, RabbitMQ), and high-performance full-stack web applications.
             </p>
             <p className="text-muted-foreground">
-              I'm passionate about creating elegant solutions to complex problems,
-              and I'm constantly learning new technologies and techniques to stay at the
-              forefront of the ever-evolving web landscape.
+              Passionate about clean architecture, database design, and cloud deployments. Always eager to build dependable software solutions for challenging engineering problems.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
               <a onClick={e => { e.preventDefault(); onContact() }} href="#contact" className="cosmic-button">
-                {" "}
                 Get In Touch
               </a>
-              <a href="mailto:nirmalperera2509@gmail.com?subject=Resume%20request" className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300">
-                Request resume
+              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300 inline-flex items-center justify-center gap-1.5">
+                View Resume ↗
               </a>
             </div>
           </div>

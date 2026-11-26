@@ -1,6 +1,6 @@
 import nodemailer from 'nodemailer'
 
-export const sendEmail = async (userEmail, userName, message) => {
+export const sendEmail = async (userEmail, userName, _message) => {
     let transporter = nodemailer.createTransport({
         host: 'smtp.gmail.com',
         port: 587,
