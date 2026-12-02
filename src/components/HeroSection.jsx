@@ -87,7 +87,7 @@ const HeroSection = ({ onContact }) => {
                         <span>Experience</span>
                     </a>
 
-                    <a
+                    {/* <a
                         href="/resume.pdf"
                         target="_blank"
                         rel="noopener noreferrer"
@@ -97,7 +97,7 @@ const HeroSection = ({ onContact }) => {
                         <FileText size={16} />
                         <span>Resume / CV</span>
                         <Download size={14} />
-                    </a>
+                    </a> */}
 
                     <button
                         onClick={onContact}

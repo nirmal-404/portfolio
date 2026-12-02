@@ -16,30 +16,30 @@ export default function Navbar({ _view, onContact }) {
   const location = useLocation();
   const isHomePage = location.pathname === '/' || location.pathname === '/home';
 
-  const handleNavClick = (item, e) => {
+  const handleNavClick = (item) => {
     if (item.anchor && isHomePage) {
-      e.preventDefault();
       const el = document.getElementById(item.anchor);
       if (el) {
-        el.scrollIntoView({ behavior: 'smooth' });
-        window.history.pushState(null, '', `#${item.anchor}`);
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     }
   };
 
+  const isItemCurrent = (item) =>
+    (item.id === 'home' && isHomePage && !location.hash) ||
+    (item.id === 'work' && location.pathname === '/work') ||
+    (item.id === 'about' && location.pathname.startsWith('/about')) ||
+    (Boolean(item.anchor) && location.hash === `#${item.anchor}`);
+
   const desktopLinks = navItems.map((item) => {
     const Icon = item.icon;
-    const isCurrent =
-      (item.id === 'home' && isHomePage && !location.hash) ||
-      (item.id === 'work' && location.pathname === '/work') ||
-      (item.id === 'about' && location.pathname.startsWith('/about')) ||
-      (location.hash === `#${item.anchor}`);
+    const isCurrent = isItemCurrent(item);
 
     return (
       <Link
         key={item.id}
         to={item.to}
-        onClick={(e) => handleNavClick(item, e)}
+        onClick={() => handleNavClick(item)}
         aria-current={isCurrent ? 'page' : undefined}
         className="transition-colors hover:text-foreground"
       >
@@ -50,20 +50,22 @@ export default function Navbar({ _view, onContact }) {
   });
 
   const mobileItems = [
-    { name: 'Home', to: '/', anchor: 'hero', icon: Home },
-    { name: 'Experience', to: '/#experience', anchor: 'experience', icon: Briefcase },
-    { name: 'Projects', to: '/#projects', anchor: 'projects', icon: Code },
-    { name: 'Skills', to: '/#skills', anchor: 'skills', icon: Cpu },
-    { name: 'Work', to: '/work', icon: Briefcase },
+    { name: 'Home', id: 'home', to: '/', anchor: 'hero', icon: Home },
+    { name: 'Experience', id: 'experience', to: '/#experience', anchor: 'experience', icon: Briefcase },
+    { name: 'Projects', id: 'projects', to: '/#projects', anchor: 'projects', icon: Code },
+    { name: 'Skills', id: 'skills', to: '/#skills', anchor: 'skills', icon: Cpu },
+    { name: 'Work', id: 'work', to: '/work', icon: Briefcase },
   ];
 
   const mobileLinks = mobileItems.map((item) => {
     const Icon = item.icon;
+    const isCurrent = isItemCurrent(item);
     return (
       <Link
         key={item.name}
         to={item.to}
-        onClick={(e) => handleNavClick(item, e)}
+        onClick={() => handleNavClick(item)}
+        aria-current={isCurrent ? 'page' : undefined}
         className="transition-colors hover:text-foreground"
       >
         {createElement(Icon, { size: 16, 'aria-hidden': true })}
@@ -85,7 +87,7 @@ export default function Navbar({ _view, onContact }) {
           </nav>
 
           <div className="flex items-center gap-2">
-            <a
+            {/* <a
               href="/resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
@@ -95,7 +97,7 @@ export default function Navbar({ _view, onContact }) {
               <FileText size={13} />
               <span>Resume</span>
               <ArrowUpRight size={13} />
-            </a>
+            </a> */}
 
             <ThemeToggle />
 
