@@ -31,10 +31,10 @@ const StraBackground = () => {
         const pointGeometry = new THREE.BufferGeometry()
         pointGeometry.setAttribute('position', new THREE.BufferAttribute(pointPositions, 3))
         const pointMaterial = new THREE.PointsMaterial({
-            color: 0x54e0d2,
+            color: 0x08c5ee,
             size: 0.045,
             transparent: true,
-            opacity: 0.8,
+            opacity: 0.78,
             blending: THREE.AdditiveBlending,
             depthWrite: false,
         })
@@ -53,9 +53,9 @@ const StraBackground = () => {
         const lineGeometry = new THREE.BufferGeometry()
         lineGeometry.setAttribute('position', new THREE.Float32BufferAttribute(linePositions, 3))
         const lineMaterial = new THREE.LineBasicMaterial({
-            color: 0x2a9d9a,
+            color: 0x0875f5,
             transparent: true,
-            opacity: 0.18,
+            opacity: 0.2,
             blending: THREE.AdditiveBlending,
             depthWrite: false,
         })
@@ -109,8 +109,8 @@ const StraBackground = () => {
             <canvas ref={canvasRef} className="absolute inset-0 h-full w-full opacity-80" />
             <div className="absolute inset-0 ambient-grid opacity-50" />
             <div className="ambient-glow -left-32 top-20 h-80 w-80" />
-            <div className="ambient-glow right-0 top-[38%] h-96 w-96 bg-[hsl(12_82%_64%_/_0.08)] [animation-delay:-5s]" />
-            <div className="absolute left-1/2 top-0 h-px w-1/2 bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
+            <div className="ambient-glow right-0 top-[36%] h-96 w-96 bg-[hsl(212_94%_50%_/_0.14)] [animation-delay:-5s]" />
+            <div className="absolute left-1/2 top-0 h-px w-1/2 bg-gradient-to-r from-transparent via-[#08C5EE]/45 to-transparent" />
         </div>
     )
 }

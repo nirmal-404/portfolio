@@ -37,16 +37,19 @@ const educationEntries = [
 const EducationSection = () => {
     return (
         <section id="education" className="py-24 px-4 relative">
-            <div className="container mx-auto max-w-5xl">
-                <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
-                    My <span className="text-primary">Education</span>
-                </h2>
-                <p className="text-center text-muted-foreground max-w-2xl mx-auto mb-12">
-                    My academic background, extracurricular activities, and campus community involvement.
-                </p>
+            <div className="container mx-auto max-w-6xl">
+                <div className="text-left mb-12">
+                    <p className="section-kicker">Academic Background</p>
+                    <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
+                        My <span className="text-gradient">Education</span>
+                    </h2>
+                    <p className="text-muted-foreground max-w-2xl mt-3 text-sm sm:text-base">
+                        Academic foundation, extracurricular leadership, and campus community involvement.
+                    </p>
+                </div>
 
-                <div className="relative mx-auto max-w-3xl">
-                    <div className="absolute left-5 md:left-1/2 top-0 bottom-0 w-px bg-border/80 md:-translate-x-1/2" />
+                <div className="relative mx-auto max-w-4xl">
+                    <div className="absolute left-5 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-[#08C5EE]/50 via-[#0875F5]/40 to-transparent md:-translate-x-1/2" />
 
                     <div className="space-y-8 md:space-y-10">
                         {educationEntries.map((entry, index) => {
@@ -118,7 +121,7 @@ const EducationSection = () => {
                                         </div>
                                     </div>
 
-                                    <div className="absolute left-3 top-8 flex h-5 w-5 -translate-x-1/2 items-center justify-center rounded-full border-2 border-background bg-primary shadow-[0_0_0_4px_hsl(var(--primary)/0.12)] md:left-1/2" />
+                                    <div className="absolute left-3 top-8 flex h-5 w-5 -translate-x-1/2 items-center justify-center rounded-full border-2 border-background bg-gradient-to-br from-[#0875F5] to-[#08C5EE] shadow-[0_0_0_4px_rgba(8,197,238,0.16)] md:left-1/2" />
                                 </motion.div>
                             )
                         })}

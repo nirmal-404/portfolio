@@ -59,64 +59,65 @@ const ContactSection = ({ isDialog = false }) => {
 
 
     return (
-        <section id={isDialog ? "contact-modal" : "contact"} className="py-24 px-4 relative bg-secondary/30">
-            <div className="container mx-auto max-w-5xl">
-                <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
-                    Get In <span className="text-primary"> Touch</span>
-                </h2>
-                <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-                    Have a project in mind or want to collaborate? Feel free to reach out.
-                    I'm always open to discussing new opportunities.
-                </p>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-                    {/* Contact infomation */}
-                    <div className="space-y-8">
-                        <h3 className="text-2xl font-semibold mb-6">
-                            {" "}
+        <section id={isDialog ? "contact-modal" : "contact"} className="py-24 px-4 relative">
+            <div className="container mx-auto max-w-6xl">
+                <div className={isDialog ? "text-center mb-10" : "text-left mb-12"}>
+                    <p className="section-kicker">Let&apos;s Work Together</p>
+                    <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
+                        Get In <span className="text-gradient">Touch</span>
+                    </h2>
+                    <p className={cn("text-muted-foreground mt-3 max-w-2xl text-sm sm:text-base", isDialog && "mx-auto")}>
+                        Have a project, business system, or cloud architecture in mind? Feel free to reach out — I&apos;m always open to discussing new opportunities.
+                    </p>
+                </div>
+
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start text-left">
+                    {/* Contact information */}
+                    <div className="glass-panel p-7 sm:p-8 space-y-7">
+                        <h3 className="text-2xl font-bold tracking-tight text-foreground">
                             Contact Information
                         </h3>
-                        <div className="space-y-6 justify-center">
+
+                        <div className="space-y-5">
                             <div className="flex items-start space-x-4">
-                                <div className="p-3 rounded-full bg-primary/10">
-                                    <Mail className="h-6 w-6 text-primary" />{" "}
+                                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#08C5EE]/30 bg-[#08C5EE]/12 text-[#08C5EE]">
+                                    <Mail className="h-5 w-5" />
                                 </div>
                                 <div>
-                                    <h4>Email</h4>
+                                    <h4 className="text-sm font-semibold text-foreground">Email</h4>
                                     <a
                                         href="mailto:nirmalperera2509@gmail.com"
-                                        className='text-muted-foreground hover:text-primary transition-colors'
+                                        className='text-sm text-muted-foreground hover:text-primary transition-colors'
                                     >
                                         nirmalperera2509@gmail.com
                                     </a>
                                 </div>
                             </div>
-                        </div>
-                        <div className="space-y-6 justify-center">
+
                             <div className="flex items-start space-x-4">
-                                <div className="p-3 rounded-full bg-primary/10">
-                                    <Phone className="h-6 w-6 text-primary" />{" "}
+                                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#08C5EE]/30 bg-[#08C5EE]/12 text-[#08C5EE]">
+                                    <Phone className="h-5 w-5" />
                                 </div>
                                 <div>
-                                    <h4>Phone</h4>
+                                    <h4 className="text-sm font-semibold text-foreground">Phone</h4>
                                     <a
                                         href="tel:+94758908057"
-                                        className='text-muted-foreground hover:text-primary transition-colors'
+                                        className='text-sm text-muted-foreground hover:text-primary transition-colors'
                                     >
                                         + (94) 75 890-8057
                                     </a>
                                 </div>
                             </div>
-                        </div>
-                        <div className="space-y-6 justify-center">
+
                             <div className="flex items-start space-x-4">
-                                <div className="p-3 rounded-full bg-primary/10">
-                                    <MapPin className="h-6 w-6 text-primary" />{" "}
+                                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#08C5EE]/30 bg-[#08C5EE]/12 text-[#08C5EE]">
+                                    <MapPin className="h-5 w-5" />
                                 </div>
                                 <div>
-                                    <h4>Location</h4>
-                                    <a className='text-muted-foreground hover:text-primary transition-colors'>
+                                    <h4 className="text-sm font-semibold text-foreground">Location</h4>
+                                    <p className='text-sm text-muted-foreground'>
                                         Gampaha, Western Province, Sri Lanka
-                                    </a>
+                                    </p>
                                 </div>
                             </div>
                         </div>
@@ -125,31 +126,33 @@ const ContactSection = ({ isDialog = false }) => {
                             <a
                                 href="/contact.vcf"
                                 download="Nirmal_Perera.vcf"
-                                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-primary/40 bg-primary/10 font-semibold text-primary text-sm transition-all duration-300 hover:bg-primary/20"
+                                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-[#08C5EE]/45 bg-[#08C5EE]/12 font-semibold text-primary text-sm transition-all duration-300 hover:bg-[#08C5EE]/22 hover:border-[#08C5EE]"
                             >
                                 <Download size={16} />
                                 <span>Save Contact</span>
                             </a>
                         </div>
 
-                        <div className='pt-8'>
-                            <h4 className='font-medium mb-4'>Connect with me</h4>
-                            <div className="flex flex-wrap gap-4 justify-center">
-                                <a href='https://web.facebook.com/manusha.perera.526/about' target='_blank' rel='noreferrer' className='p-3 rounded-full bg-primary/10 text-foreground hover:text-primary transition-colors' aria-label='Facebook'>
-                                    <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current" role="img" aria-hidden="true">
+                        <div className='pt-5 border-t border-[#0875F5]/20'>
+                            <h4 className='text-xs font-mono uppercase tracking-[0.16em] text-muted-foreground mb-4'>
+                                Connect with me
+                            </h4>
+                            <div className="flex flex-wrap gap-3">
+                                <a href='https://web.facebook.com/manusha.perera.526/about' target='_blank' rel='noreferrer' className='flex h-10 w-10 items-center justify-center rounded-xl border border-[#0875F5]/25 bg-background/60 text-muted-foreground hover:border-[#08C5EE]/60 hover:text-primary transition-all' aria-label='Facebook'>
+                                    <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" role="img" aria-hidden="true">
                                         <path d={siFacebook.path} />
                                     </svg>
                                 </a>
-                                <a href='https://www.linkedin.com/in/nirmal-perera-65446b252/' target='_blank' rel='noreferrer' className='p-3 rounded-full bg-primary/10 text-foreground hover:text-primary transition-colors' aria-label='LinkedIn'>
-                                    <Linkedin />
+                                <a href='https://www.linkedin.com/in/nirmal-perera-65446b252/' target='_blank' rel='noreferrer' className='flex h-10 w-10 items-center justify-center rounded-xl border border-[#0875F5]/25 bg-background/60 text-muted-foreground hover:border-[#08C5EE]/60 hover:text-primary transition-all' aria-label='LinkedIn'>
+                                    <Linkedin className="h-4 w-4" />
                                 </a>
-                                <a href='https://github.com/nirmal-404' target='_blank' rel='noreferrer' className='p-3 rounded-full bg-primary/10 text-foreground hover:text-primary transition-colors' aria-label='GitHub'>
-                                    <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current" role="img" aria-hidden="true">
+                                <a href='https://github.com/nirmal-404' target='_blank' rel='noreferrer' className='flex h-10 w-10 items-center justify-center rounded-xl border border-[#0875F5]/25 bg-background/60 text-muted-foreground hover:border-[#08C5EE]/60 hover:text-primary transition-all' aria-label='GitHub'>
+                                    <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" role="img" aria-hidden="true">
                                         <path d={siGithub.path} />
                                     </svg>
                                 </a>
-                                <a href='https://medium.com/@nirmalperera2509' target='_blank' rel='noreferrer' className='p-3 rounded-full bg-primary/10 text-foreground hover:text-primary transition-colors' aria-label='Medium'>
-                                    <svg viewBox="0 0 24 24" className="h-5 w-5 fill-current" role="img" aria-hidden="true">
+                                <a href='https://medium.com/@nirmalperera2509' target='_blank' rel='noreferrer' className='flex h-10 w-10 items-center justify-center rounded-xl border border-[#0875F5]/25 bg-background/60 text-muted-foreground hover:border-[#08C5EE]/60 hover:text-primary transition-all' aria-label='Medium'>
+                                    <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" role="img" aria-hidden="true">
                                         <path d={siMedium.path} />
                                     </svg>
                                 </a>
@@ -157,39 +160,38 @@ const ContactSection = ({ isDialog = false }) => {
                         </div>
                     </div>
 
-                    {/* contact form */}
-                    <div className='bg-card p-8 rounded-lg shadow-xs'>
-                        <h3 className="text-2xl font-semibold mb-6">
+                    {/* Contact form */}
+                    <div className='gradient-border p-7 sm:p-8'>
+                        <h3 className="text-2xl font-bold tracking-tight text-foreground mb-6">
                             Send a Message
                         </h3>
 
-                        <form className='space-y-6' onSubmit={handleSubmit}>
+                        <form className='space-y-5' onSubmit={handleSubmit}>
                             <div>
-                                <label htmlFor="name" className='block text-sm font-medium mb-2'>Your name</label>
-                                <input type="text" id="name" name='name' required className='w-full px-4 py-3 rounded-md border border-input bg-background focus:outline-hidden focus:ring-2 focus:ring-primary' placeholder='Jhon Doe..' />
+                                <label htmlFor="name" className='block text-xs font-mono uppercase tracking-wider text-muted-foreground mb-2'>Your name</label>
+                                <input type="text" id="name" name='name' required className='w-full px-4 py-3 rounded-xl border border-[#0875F5]/25 bg-background/70 text-foreground placeholder:text-muted-foreground/60 focus:outline-hidden focus:border-[#08C5EE] focus:ring-2 focus:ring-[#08C5EE]/25 transition-all' placeholder='John Doe' />
                             </div>
 
                             <div>
-                                <label htmlFor="email" className='block text-sm font-medium mb-2'>Your email</label>
-                                <input type="email" id="email" name='email' required className='w-full px-4 py-3 rounded-md border border-input bg-background focus:outline-hidden focus:ring-2 focus:ring-primary' placeholder='jhondoe@gmail.com' />
+                                <label htmlFor="email" className='block text-xs font-mono uppercase tracking-wider text-muted-foreground mb-2'>Your email</label>
+                                <input type="email" id="email" name='email' required className='w-full px-4 py-3 rounded-xl border border-[#0875F5]/25 bg-background/70 text-foreground placeholder:text-muted-foreground/60 focus:outline-hidden focus:border-[#08C5EE] focus:ring-2 focus:ring-[#08C5EE]/25 transition-all' placeholder='johndoe@gmail.com' />
                             </div>
 
                             <div>
-                                <label htmlFor="phone" className='block text-sm font-medium mb-2'>Your phone</label>
-                                <input type="phone" id="phone" name='phone' className='w-full px-4 py-3 rounded-md border border-input bg-background focus:outline-hidden focus:ring-2 focus:ring-primary' placeholder='+94 7X XXX XXXX' />
+                                <label htmlFor="phone" className='block text-xs font-mono uppercase tracking-wider text-muted-foreground mb-2'>Your phone</label>
+                                <input type="phone" id="phone" name='phone' className='w-full px-4 py-3 rounded-xl border border-[#0875F5]/25 bg-background/70 text-foreground placeholder:text-muted-foreground/60 focus:outline-hidden focus:border-[#08C5EE] focus:ring-2 focus:ring-[#08C5EE]/25 transition-all' placeholder='+94 7X XXX XXXX' />
                             </div>
 
                             <div>
-                                <label htmlFor="message" className='block text-sm font-medium mb-2'>{" "} Your message</label>
-                                <textarea type="text" id="message" name='message' required className='w-full px-4 py-3 rounded-md border border-input bg-background focus:outline-hidden focus:ring-2 focus:ring-primary resize-none' placeholder="Hello, I'd like to talk about..." />
+                                <label htmlFor="message" className='block text-xs font-mono uppercase tracking-wider text-muted-foreground mb-2'>Your message</label>
+                                <textarea type="text" id="message" name='message' rows={4} required className='w-full px-4 py-3 rounded-xl border border-[#0875F5]/25 bg-background/70 text-foreground placeholder:text-muted-foreground/60 focus:outline-hidden focus:border-[#08C5EE] focus:ring-2 focus:ring-[#08C5EE]/25 resize-none transition-all' placeholder="Hello Nirmal, I'd like to discuss a project..." />
                             </div>
 
                             <button type='submit'
+                                disabled={isSubmitting}
                                 className={cn("cosmic-button w-full flex items-center justify-center gap-2")}>
                                 {isSubmitting ? "Sending..." : "Send Message"}
-                                {isSubmitting ? <Loader size={16} /> : <Send size={16} />}
-
-
+                                {isSubmitting ? <Loader size={16} className="animate-spin" /> : <Send size={16} />}
                             </button>
                         </form>
                     </div>

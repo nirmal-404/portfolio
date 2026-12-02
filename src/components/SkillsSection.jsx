@@ -115,53 +115,60 @@ const SkillsSection = () => {
   };
 
   return (
-    <section id="skills" className="py-12 px-4 relative bg-secondary/30">
-      <div className="container mx-auto max-w-4xl">
-        <h2 className="text-3xl font-bold mb-6 text-center">
-          My <span className="text-primary">Skills</span>
-        </h2>
+    <section id="skills" className="py-24 px-4 relative">
+      <div className="container mx-auto max-w-6xl">
+        <div className="text-left mb-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div>
+            <p className="section-kicker">Technical Stack</p>
+            <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
+              Skills &amp; <span className="text-gradient">Technologies</span>
+            </h2>
+            <p className="text-muted-foreground mt-3 max-w-2xl text-sm sm:text-base">
+              Languages, frameworks, databases, and DevOps tooling I use to build reliable software and cloud infrastructure.
+            </p>
+          </div>
+        </div>
 
         {/* Category Filter */}
-        <div className="flex flex-wrap justify-center gap-2 mb-8">
+        <div className="flex flex-wrap justify-start gap-2 mb-8">
           {categories.map((category) => (
-            <motion.button
+            <button
               key={category.id}
+              type="button"
               onClick={() => setActiveCategory(category.id)}
-              whileHover={{ y: -2, scale: 1.04 }}
-              whileTap={{ scale: 0.96 }}
               className={cn(
-                "px-3 py-1 rounded-full text-xs transition-colors duration-300",
+                "px-4 py-1.5 rounded-full text-xs font-medium transition-all duration-200 cursor-pointer",
                 activeCategory === category.id
-                  ? "bg-primary text-primary-foreground"
-                  : "bg-secondary/70 hover:bg-secondary"
+                  ? "bg-gradient-to-r from-[#0875F5] to-[#08C5EE] text-[#F7F9FC] shadow-[0_6px_20px_-4px_rgba(8,197,238,0.45)]"
+                  : "border border-[#0875F5]/25 bg-card/75 text-muted-foreground hover:border-[#08C5EE]/50 hover:text-foreground"
               )}
             >
               {category.name}
-            </motion.button>
+            </button>
           ))}
         </div>
 
         {/* Skills Icons Grid */}
-        <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-4 md:gap-6">
+        <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3.5 md:gap-4">
           {getVisibleSkills().map((skill, index) => (
             <motion.div
-              key={index}
-              whileHover={{ y: -8, rotateX: 5, rotateY: -5, scale: 1.04 }}
-              transition={{ type: "spring", stiffness: 320, damping: 18 }}
-              className="group relative flex flex-col items-center justify-center overflow-hidden rounded-lg border border-border/60 bg-card/75 p-3 shadow-[0_10px_30px_hsl(195_45%_3%_/_0.1)] transition-colors duration-300 hover:border-primary/60 hover:bg-card"
+              key={`${skill.name}-${index}`}
+              whileHover={{ y: -4 }}
+              transition={{ type: "spring", stiffness: 320, damping: 22 }}
+              className="group relative flex flex-col items-center justify-center gap-2.5 overflow-hidden rounded-xl border border-[#0875F5]/22 bg-card/85 p-3.5 shadow-[0_12px_28px_-14px_rgba(3,13,32,0.7)] transition-all duration-300 hover:border-[#08C5EE]/60 hover:shadow-[0_14px_30px_-10px_rgba(8,197,238,0.22)]"
             >
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-primary/15 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-              <motion.div
-                whileHover={{ scale: 1.18, rotate: 5 }}
-                className="relative flex h-10 w-10 items-center justify-center"
-              >
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#08C5EE]/12 via-transparent to-[#0875F5]/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+              <div className="relative flex h-10 w-10 items-center justify-center rounded-lg bg-background/50 p-1.5 border border-[#0875F5]/15">
                 <img
                   src={skill.icon}
                   alt={skill.name}
-                  className="max-h-full max-w-full object-contain"
+                  loading="lazy"
+                  className="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-110"
                 />
-              </motion.div>
-              <span className="relative text-center text-xs opacity-80 transition-opacity group-hover:opacity-100">{skill.name}</span>
+              </div>
+              <span className="relative text-center text-xs font-medium text-muted-foreground transition-colors group-hover:text-foreground">
+                {skill.name}
+              </span>
             </motion.div>
           ))}
         </div>

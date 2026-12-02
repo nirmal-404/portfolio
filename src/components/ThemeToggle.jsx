@@ -38,7 +38,7 @@ const ThemeToggle = () => {
             )}
             aria-label="Toggle theme"
         >
-            {isDarkMode ? <Sun className='h-5 w-5 text-yellow-300' /> : <Moon className='h-5 w-5 text-blue-900' />}
+            {isDarkMode ? <Sun className='h-4 w-4 text-[#08C5EE]' /> : <Moon className='h-4 w-4 text-[#0875F5]' />}
         </button>
     )
 }

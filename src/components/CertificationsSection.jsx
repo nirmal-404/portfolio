@@ -160,14 +160,17 @@ const CertificationsSection = () => {
     }
 
     return (
-        <section id="certifications" className="py-24 px-4 relative">
+        <section id="certifications" className="py-24 px-4 relative bg-secondary/45 border-y border-[#0875F5]/15">
             <div className="container mx-auto max-w-6xl">
-                <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
-                    My <span className="text-primary">Certifications</span>
-                </h2>
-                <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-                    Professional certifications and courses I have completed to expand my skills
-                </p>
+                <div className="text-left mb-12">
+                    <p className="section-kicker">Verified Credentials</p>
+                    <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
+                        My <span className="text-gradient">Certifications</span>
+                    </h2>
+                    <p className="text-muted-foreground mt-3 max-w-2xl text-sm sm:text-base">
+                        Professional certifications and technical courses completed across DevOps, cloud infrastructure, AI/ML, and web engineering.
+                    </p>
+                </div>
 
                 <div className="project-grid">
                     {[...certifications].reverse().map(cert => (
@@ -218,20 +221,21 @@ const CertificationsSection = () => {
             {/* Expanded Preview Modal */}
             {selectedCert && (
                 <div
-                    className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4"
+                    className="fixed inset-0 z-50 flex items-center justify-center bg-[#030D20]/80 backdrop-blur-md p-4"
                     onClick={() => setSelectedCert(null)}
                 >
                     <div
-                        className="relative bg-card rounded-xl overflow-y-auto shadow-2xl max-w-4xl w-full max-h-[calc(100vh-2rem)] border border-primary/20"
+                        className="relative bg-card rounded-2xl overflow-y-auto shadow-2xl max-w-4xl w-full max-h-[calc(100vh-2rem)] border border-[#08C5EE]/35"
                         onClick={(e) => e.stopPropagation()}
                     >
                         {/* Close Button */}
                         <button
                             onClick={() => setSelectedCert(null)}
-                            className="absolute top-4 right-4 z-10 bg-black/60 hover:bg-black/80 text-white rounded-full p-2 transition-all duration-300 hover:scale-110"
+                            className="absolute top-4 right-4 z-10 bg-[#030D20]/80 hover:bg-[#0875F5] text-[#F7F9FC] border border-[#08C5EE]/35 rounded-full p-2 transition-all duration-300 cursor-pointer"
+                            aria-label="Close certificate preview"
                         >
                             <svg
-                                className="w-6 h-6"
+                                className="w-5 h-5"
                                 fill="none"
                                 stroke="currentColor"
                                 viewBox="0 0 24 24"
@@ -246,7 +250,7 @@ const CertificationsSection = () => {
                         </button>
 
                         {/* Large Certificate Image */}
-                        <div className="w-full bg-gradient-to-br from-primary/10 to-secondary/10 relative">
+                        <div className="w-full bg-gradient-to-br from-[#0875F5]/15 to-[#08C5EE]/10 relative">
                             <img
                                 src={selectedCert.preview}
                                 alt={selectedCert.title}
@@ -255,42 +259,42 @@ const CertificationsSection = () => {
                         </div>
 
                         {/* Modal Content */}
-                        <div className="p-6 space-y-4">
+                        <div className="p-6 space-y-4 text-left">
                             <div>
-                                <p className="text-sm font-bold text-primary uppercase tracking-wider mb-2">
+                                <p className="text-xs font-mono font-bold text-primary uppercase tracking-wider mb-2">
                                     {selectedCert.issuer}
                                 </p>
-                                <h3 className="text-3xl font-bold text-foreground">
+                                <h3 className="text-2xl sm:text-3xl font-bold text-foreground">
                                     {selectedCert.title}
                                 </h3>
                             </div>
 
                             {/* Verification Code Section */}
-                            <div className="p-4 bg-gradient-to-r from-primary/10 to-secondary/10 rounded-lg border border-primary/20">
-                                <p className="text-sm font-semibold text-muted-foreground mb-3">Verification Code:</p>
-                                <div className="flex items-center justify-between gap-4">
-                                    <code className="text-base font-mono text-foreground bg-background/80 p-3 rounded flex-1 break-all border border-primary/10 font-semibold">
+                            <div className="p-4 bg-gradient-to-r from-[#0875F5]/12 to-[#08C5EE]/10 rounded-xl border border-[#08C5EE]/25">
+                                <p className="text-xs font-mono uppercase tracking-wider text-muted-foreground mb-2.5">Verification Code</p>
+                                <div className="flex items-center justify-between gap-3">
+                                    <code className="text-sm sm:text-base font-mono text-foreground bg-background/80 p-3 rounded-lg flex-1 break-all border border-[#0875F5]/25 font-semibold">
                                         {selectedCert.verificationCode}
                                     </code>
                                     <button
                                         onClick={() => handleCopyCode(selectedCert.verificationCode)}
-                                        className="flex-shrink-0 p-3 hover:bg-primary/30 rounded-lg transition-colors duration-200"
+                                        className="flex-shrink-0 p-3 hover:bg-[#08C5EE]/20 rounded-lg transition-colors duration-200 cursor-pointer"
                                         title="Copy verification code"
                                     >
                                         {copiedCode === selectedCert.verificationCode ? (
-                                            <Check className="w-6 h-6 text-primary" />
+                                            <Check className="w-5 h-5 text-primary" />
                                         ) : (
-                                            <Copy className="w-6 h-6 text-muted-foreground hover:text-primary" />
+                                            <Copy className="w-5 h-5 text-muted-foreground hover:text-primary" />
                                         )}
                                     </button>
                                 </div>
                             </div>
 
                             {/* Modal Action Buttons */}
-                            <div className="flex gap-3 pt-4 border-t border-primary/10">
+                            <div className="flex flex-col sm:flex-row gap-3 pt-4 border-t border-[#0875F5]/20">
                                 <button
                                     onClick={() => handleDownload(selectedCert.download, selectedCert.title)}
-                                    className="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-secondary text-secondary-foreground rounded-lg hover:bg-secondary/80 transition-all duration-300 font-semibold"
+                                    className="flex-1 flex items-center justify-center gap-2 px-4 py-3 border border-[#0875F5]/35 bg-background/70 text-foreground rounded-xl hover:border-[#08C5EE] hover:text-primary transition-all duration-300 font-semibold cursor-pointer"
                                     title="Download certificate"
                                 >
                                     <Download className="w-5 h-5" />
@@ -300,7 +304,7 @@ const CertificationsSection = () => {
                                     href={selectedCert.verificationLink}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-gradient-to-r from-primary to-primary/80 text-white rounded-lg hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 font-semibold"
+                                    className="cosmic-button flex-1 flex items-center justify-center gap-2"
                                 >
                                     <ExternalLink className="w-5 h-5" />
                                     Verify Certificate
