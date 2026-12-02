@@ -1,10 +1,6 @@
 import React from 'react';
 import {
-  Activity,
   ArrowRight,
-  Cloud,
-  Code2,
-  Cpu,
   Download,
   FileText,
   Github,
@@ -23,8 +19,6 @@ const coreTech = [
   'PostgreSQL',
   'Cloud',
 ];
-
-const telemetryBars = [42, 68, 54, 82, 74, 94, 86, 100];
 
 const HeroSection = ({ onContact }) => {
   const handleScrollTo = (id) => (e) => {
@@ -160,7 +154,7 @@ const HeroSection = ({ onContact }) => {
               aria-hidden="true"
             />
 
-            {/* Main Dashboard / IDE Workspace Frame */}
+            {/* Main System Blueprint Card */}
             <div className="relative glass-panel p-5 sm:p-6 overflow-hidden">
               {/* Top Window Header */}
               <div className="flex items-center justify-between gap-3 pb-4 border-b border-[#0875F5]/20">
@@ -170,29 +164,27 @@ const HeroSection = ({ onContact }) => {
                     <span className="h-2.5 w-2.5 rounded-full bg-[#08C5EE]/75" />
                     <span className="h-2.5 w-2.5 rounded-full bg-[#F7F9FC]/35" />
                   </div>
-                  <span className="ml-1 inline-flex items-center gap-1.5 font-mono text-xs text-[#AFC1D6]">
+                  <span className="ml-1 inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[#F7F9FC]">
                     <Terminal size={13} className="text-[#08C5EE]" />
-                    <span>platform.config.ts</span>
+                    <span>System Blueprint</span>
                   </span>
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-[#08C5EE]/35 bg-[#08C5EE]/10 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-[#08C5EE]">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#08C5EE] animate-pulse-subtle" />
-                  Production
+                  engineer.ts
                 </span>
               </div>
 
               {/* Code Preview Block */}
-              <div className="mt-4 rounded-xl border border-[#0875F5]/20 bg-[#061A3B]/80 p-4 font-mono text-xs leading-6 overflow-x-auto">
-                <div className="flex items-center justify-between text-[10px] uppercase tracking-widest text-[#AFC1D6]/70 mb-2">
-                  <span>System Blueprint</span>
-                  <span className="text-[#08C5EE]">v2.6 · TS</span>
-                </div>
+              <div className="mt-4 rounded-xl border border-[#0875F5]/20 bg-[#061A3B]/80 p-4 sm:p-5 font-mono text-xs leading-6 overflow-x-auto">
                 <pre className="text-[#F7F9FC] m-0">
                   <code>
                     <span className="text-[#0875F5]">const</span>{' '}
                     <span className="text-[#08C5EE]">engineer</span> = {'{\n'}
                     {'  '}name:{' '}
                     <span className="text-[#AFC1D6]">&quot;Nirmal Perera&quot;</span>,{'\n'}
+                    {'  '}role:{' '}
+                    <span className="text-[#AFC1D6]">&quot;Full-Stack Developer&quot;</span>,{'\n'}
                     {'  '}focus: [
                     <span className="text-[#08C5EE]">&quot;Web Apps&quot;</span>,{' '}
                     <span className="text-[#08C5EE]">&quot;Business Systems&quot;</span>,{' '}
@@ -202,81 +194,39 @@ const HeroSection = ({ onContact }) => {
                     <span className="text-[#AFC1D6]">&quot;React · Next.js · Angular&quot;</span>,{'\n'}
                     {'    '}backend:{' '}
                     <span className="text-[#AFC1D6]">&quot;Node · Spring Boot · .NET · PHP&quot;</span>,{'\n'}
+                    {'    '}database:{' '}
+                    <span className="text-[#AFC1D6]">&quot;MongoDB · MySQL · PostgreSQL&quot;</span>,{'\n'}
+                    {'    '}cloud:{' '}
+                    <span className="text-[#AFC1D6]">&quot;AWS · Azure · Docker · K8s · CI/CD&quot;</span>,{'\n'}
                     {'  }'},{'\n'}
                     {'}'};
                   </code>
                 </pre>
               </div>
 
-              {/* Telemetry & Analytics Strip */}
-              <div className="mt-4 grid grid-cols-1 sm:grid-cols-[1fr_auto] gap-4 items-end rounded-xl border border-[#0875F5]/20 bg-[#061A3B]/65 p-4">
-                <div className="grid grid-cols-3 gap-3">
-                  <div>
-                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#AFC1D6]">
-                      Projects
-                    </p>
-                    <p className="mt-0.5 text-lg font-bold text-[#F7F9FC]">26+</p>
-                  </div>
-                  <div>
-                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#AFC1D6]">
-                      Architecture
-                    </p>
-                    <p className="mt-0.5 text-lg font-bold text-[#08C5EE]">Scalable</p>
-                  </div>
-                  <div>
-                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#AFC1D6]">
-                      Delivery
-                    </p>
-                    <p className="mt-0.5 text-lg font-bold text-[#F7F9FC]">End-to-End</p>
-                  </div>
-                </div>
-
-                {/* Mini Throughput Bar Visualization */}
-                <div className="flex items-end gap-1.5 h-10 pt-2 sm:pt-0" aria-hidden="true">
-                  {telemetryBars.map((height, idx) => (
-                    <span
-                      key={idx}
-                      style={{ height: `${height}%` }}
-                      className="w-2 rounded-t-sm bg-gradient-to-t from-[#0875F5] to-[#08C5EE] opacity-85"
-                    />
-                  ))}
-                </div>
-              </div>
-
-              {/* Bottom Integrated Status Row */}
+              {/* Stats Strip */}
               <div className="mt-4 grid grid-cols-2 gap-3">
-                <div className="flex items-center gap-3 rounded-xl border border-[#0875F5]/20 bg-[#061A3B]/60 p-3">
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0875F5]/15 border border-[#0875F5]/30 text-[#08C5EE]">
-                    <Cloud size={17} />
-                  </div>
-                  <div className="min-w-0">
-                    <p className="text-xs font-semibold text-[#F7F9FC] truncate">Cloud &amp; DevOps</p>
-                    <p className="text-[11px] font-mono text-[#AFC1D6] truncate">Docker · K8s · CI/CD</p>
-                  </div>
-                </div>
+                <a
+                  href="#projects"
+                  onClick={handleScrollTo('projects')}
+                  className="rounded-xl border border-[#0875F5]/20 bg-[#061A3B]/65 p-4 transition-colors hover:border-[#08C5EE]/50"
+                >
+                  <p className="font-mono text-[10px] uppercase tracking-wider text-[#AFC1D6]">
+                    Projects
+                  </p>
+                  <p className="mt-0.5 text-xl font-bold text-[#F7F9FC]">26+</p>
+                </a>
 
-                <div className="flex items-center gap-3 rounded-xl border border-[#08C5EE]/25 bg-[#061A3B]/60 p-3">
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#08C5EE]/15 border border-[#08C5EE]/30 text-[#08C5EE]">
-                    <Cpu size={17} />
-                  </div>
-                  <div className="min-w-0">
-                    <p className="text-xs font-semibold text-[#F7F9FC] truncate">AI &amp; Automation</p>
-                    <p className="text-[11px] font-mono text-[#AFC1D6] truncate">Workflows · APIs</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Subtle Floating Overlay Card (Desktop) */}
-            <div className="hidden sm:flex items-center gap-3 rounded-xl border border-[#08C5EE]/35 bg-[#030D20]/95 backdrop-blur-xl px-4 py-2.5 shadow-[0_14px_34px_rgba(3,13,32,0.75)] mt-4 lg:mt-0 lg:absolute lg:-bottom-5 lg:-left-6 animate-float">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-[#0875F5] to-[#08C5EE] text-[#F7F9FC]">
-                <Code2 size={16} />
-              </div>
-              <div>
-                <p className="text-xs font-semibold text-[#F7F9FC]">Full-Stack Systems</p>
-                <p className="text-[11px] font-mono text-[#08C5EE] inline-flex items-center gap-1">
-                  <Activity size={11} /> Event-Driven &amp; Cloud Ready
-                </p>
+                <a
+                  href="#certifications"
+                  onClick={handleScrollTo('certifications')}
+                  className="rounded-xl border border-[#08C5EE]/25 bg-[#061A3B]/65 p-4 transition-colors hover:border-[#08C5EE]/60"
+                >
+                  <p className="font-mono text-[10px] uppercase tracking-wider text-[#AFC1D6]">
+                    Certificates
+                  </p>
+                  <p className="mt-0.5 text-xl font-bold text-[#08C5EE]">10+</p>
+                </a>
               </div>
             </div>
           </div>

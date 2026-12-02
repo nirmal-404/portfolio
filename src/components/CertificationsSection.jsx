@@ -21,7 +21,7 @@ const certifications = [
         download: "/certifications/raw/2 Web Design for Beginners.pdf",
         verificationLink: "https://open.uom.lk/verify",
         verificationCode: "RFxPwFFJ0X",
-        date: "2024",
+        date: "2025",
     },
     {
         id: 3,
@@ -31,7 +31,7 @@ const certifications = [
         download: "/certifications/raw/3 Python for Beginners.pdf",
         verificationLink: "https://open.uom.lk/verify",
         verificationCode: "iZaGDBAyUE",
-        date: "2024",
+        date: "2025",
     },
     {
         id: 4,
@@ -41,7 +41,7 @@ const certifications = [
         download: "/certifications/raw/4 Version Controlling 101 From Zero to Hero.pdf",
         verificationLink: "https://devopsacademy.online/",
         verificationCode: "WQPf7SknFcRDfCh5qmLQ",
-        date: "2024",
+        date: "2025",
     },
     {
         id: 5,
@@ -51,7 +51,7 @@ const certifications = [
         download: "/certifications/raw/5 Jenkins For Beginners.pdf",
         verificationLink: "https://learn.kodekloud.com/learn/certificate/9e1fc71d-f5c8-4fcd-a1e8-3164091726a7",
         verificationCode: "9e1fc71d-f5c8-4fcd-a1e8-3164091726a7",
-        date: "2024",
+        date: "2026",
     },
     {
         id: 6,
@@ -61,7 +61,7 @@ const certifications = [
         download: "/certifications/raw/6 Docker Training Course for the Absolute Beginner.pdf",
         verificationLink: "https://learn.kodekloud.com/learn/certificate/64eff0c8-79a4-42bd-acb9-bb18bcc6c468",
         verificationCode: "64eff0c8-79a4-42bd-acb9-bb18bcc6c468",
-        date: "2024",
+        date: "2026",
     },
     {
         id: 7,
@@ -71,7 +71,7 @@ const certifications = [
         download: "/certifications/raw/7 Kubernetes for the Absolute Beginners - Hands-on Tutorial.pdf",
         verificationLink: "https://learn.kodekloud.com/learn/certificate/b03ebf42-5539-4df1-9cee-91ea76a5bcb6",
         verificationCode: "b03ebf42-5539-4df1-9cee-91ea76a5bcb6",
-        date: "2024",
+        date: "2026",
     },
     {
         id: 8,
@@ -81,7 +81,7 @@ const certifications = [
         download: "/certifications/raw/8 AIML Engineer - Stage 1.pdf",
         verificationLink: "https://code.sliit.org/certificates/e1ggdfcb9n",
         verificationCode: "e1ggdfcb9n",
-        date: "2024",
+        date: "2026",
     },
     // {
     //     id: 9,
@@ -91,7 +91,7 @@ const certifications = [
     //     download: "/certifications/raw/9 Terraform Basics Training Course.pdf",
     //     verificationLink: "https://learn.kodekloud.com/learn/certificate/3114d2a3-4dc4-476b-9c7d-21f69c0fcdc3",
     //     verificationCode: "3114d2a3-4dc4-476b-9c7d-21f69c0fcdc3",
-    //     date: "2024",
+    //     date: "2026",
     // },
     // {
     //     id: 10,
@@ -101,7 +101,7 @@ const certifications = [
     //     download: "/certifications/raw/10 Learn Ansible Basics - Beginners CourseLearn Ansible Basics - Beginners Course.pdf",
     //     verificationLink: "https://learn.kodekloud.com/learn/certificate/a631f880-bdcc-47e9-a5cc-5d9c1d7780bf",
     //     verificationCode: "a631f880-bdcc-47e9-a5cc-5d9c1d7780bf",
-    //     date: "2024",
+    //     date: "2026",
     // },
     // {
     //     id: 11,
@@ -111,7 +111,7 @@ const certifications = [
     //     download: "/certifications/raw/11 Helm for Beginners.pdf",
     //     verificationLink: "https://learn.kodekloud.com/learn/certificate/c9984ff1-1623-4689-8d82-10828b0434ba",
     //     verificationCode: "c9984ff1-1623-4689-8d82-10828b0434ba",
-    //     date: "2024",
+    //     date: "2026",
     // },
     // {
     //     id: 12,
@@ -121,7 +121,7 @@ const certifications = [
     //     download: "/certifications/raw/12 Istio Service Mesh.pdf",
     //     verificationLink: "https://learn.kodekloud.com/learn/certificate/319c434b-e2a7-424a-9e9d-191d01970c7b",
     //     verificationCode: "319c434b-e2a7-424a-9e9d-191d01970c7b",
-    //     date: "2024",
+    //     date: "2026",
     // },
     // {
     //     id: 13,
@@ -131,8 +131,28 @@ const certifications = [
     //     download: "/certifications/raw/13 GitOps with ArgoCD.pdf",
     //     verificationLink: "https://learn.kodekloud.com/learn/certificate/225bba02-0ee9-4796-aa8e-d5bcc16eadb5",
     //     verificationCode: "225bba02-0ee9-4796-aa8e-d5bcc16eadb5",
-    //     date: "2024",
+    //     date: "2026",
     // },
+    {
+        id: 14,
+        title: "Introduction to Automation",
+        issuer: "UiPath",
+        preview: "/certifications/previews/14 Introductiono to Automation.png",
+        download: "/certifications/raw/14 Introduction to Automation.pdf",
+        verificationLink: null,
+        verificationCode: null,
+        date: "2026",
+    },
+    {
+        id: 15,
+        title: "Explore automation development with UiPath (v2024.10)",
+        issuer: "UiPath",
+        preview: "/certifications/previews/15 Explore automation development withh UIPathhhhh.png",
+        download: "/certifications/raw/15 Explore automation development with UiPath.pdf",
+        verificationLink: null,
+        verificationCode: null,
+        date: "2026",
+    },
 ]
 
 const CertificationsSection = () => {
@@ -195,22 +215,26 @@ const CertificationsSection = () => {
                                     >
                                         <Download size={16} /> Download
                                     </button>
-                                    <button
-                                        type="button"
-                                        onClick={() => handleCopyCode(cert.verificationCode)}
-                                        className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary"
-                                    >
-                                        {copiedCode === cert.verificationCode ? <Check size={16} /> : <Copy size={16} />}
-                                        {copiedCode === cert.verificationCode ? 'Copied!' : 'Copy code'}
-                                    </button>
-                                    <a
-                                        href={cert.verificationLink}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="inline-flex items-center gap-2 text-sm text-primary"
-                                    >
-                                        Verify <ExternalLink size={15} />
-                                    </a>
+                                    {cert.verificationCode && (
+                                        <button
+                                            type="button"
+                                            onClick={() => handleCopyCode(cert.verificationCode)}
+                                            className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary"
+                                        >
+                                            {copiedCode === cert.verificationCode ? <Check size={16} /> : <Copy size={16} />}
+                                            {copiedCode === cert.verificationCode ? 'Copied!' : 'Copy code'}
+                                        </button>
+                                    )}
+                                    {cert.verificationLink && (
+                                        <a
+                                            href={cert.verificationLink}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="inline-flex items-center gap-2 text-sm text-primary"
+                                        >
+                                            Verify <ExternalLink size={15} />
+                                        </a>
+                                    )}
                                 </div>
                             </div>
                         </article>
@@ -270,25 +294,27 @@ const CertificationsSection = () => {
                             </div>
 
                             {/* Verification Code Section */}
-                            <div className="p-4 bg-gradient-to-r from-[#0875F5]/12 to-[#08C5EE]/10 rounded-xl border border-[#08C5EE]/25">
-                                <p className="text-xs font-mono uppercase tracking-wider text-muted-foreground mb-2.5">Verification Code</p>
-                                <div className="flex items-center justify-between gap-3">
-                                    <code className="text-sm sm:text-base font-mono text-foreground bg-background/80 p-3 rounded-lg flex-1 break-all border border-[#0875F5]/25 font-semibold">
-                                        {selectedCert.verificationCode}
-                                    </code>
-                                    <button
-                                        onClick={() => handleCopyCode(selectedCert.verificationCode)}
-                                        className="flex-shrink-0 p-3 hover:bg-[#08C5EE]/20 rounded-lg transition-colors duration-200 cursor-pointer"
-                                        title="Copy verification code"
-                                    >
-                                        {copiedCode === selectedCert.verificationCode ? (
-                                            <Check className="w-5 h-5 text-primary" />
-                                        ) : (
-                                            <Copy className="w-5 h-5 text-muted-foreground hover:text-primary" />
-                                        )}
-                                    </button>
+                            {selectedCert.verificationCode && (
+                                <div className="p-4 bg-gradient-to-r from-[#0875F5]/12 to-[#08C5EE]/10 rounded-xl border border-[#08C5EE]/25">
+                                    <p className="text-xs font-mono uppercase tracking-wider text-muted-foreground mb-2.5">Verification Code</p>
+                                    <div className="flex items-center justify-between gap-3">
+                                        <code className="text-sm sm:text-base font-mono text-foreground bg-background/80 p-3 rounded-lg flex-1 break-all border border-[#0875F5]/25 font-semibold">
+                                            {selectedCert.verificationCode}
+                                        </code>
+                                        <button
+                                            onClick={() => handleCopyCode(selectedCert.verificationCode)}
+                                            className="flex-shrink-0 p-3 hover:bg-[#08C5EE]/20 rounded-lg transition-colors duration-200 cursor-pointer"
+                                            title="Copy verification code"
+                                        >
+                                            {copiedCode === selectedCert.verificationCode ? (
+                                                <Check className="w-5 h-5 text-primary" />
+                                            ) : (
+                                                <Copy className="w-5 h-5 text-muted-foreground hover:text-primary" />
+                                            )}
+                                        </button>
+                                    </div>
                                 </div>
-                            </div>
+                            )}
 
                             {/* Modal Action Buttons */}
                             <div className="flex flex-col sm:flex-row gap-3 pt-4 border-t border-[#0875F5]/20">
@@ -300,15 +326,17 @@ const CertificationsSection = () => {
                                     <Download className="w-5 h-5" />
                                     Download
                                 </button>
-                                <a
-                                    href={selectedCert.verificationLink}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="cosmic-button flex-1 flex items-center justify-center gap-2"
-                                >
-                                    <ExternalLink className="w-5 h-5" />
-                                    Verify Certificate
-                                </a>
+                                {selectedCert.verificationLink && (
+                                    <a
+                                        href={selectedCert.verificationLink}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="cosmic-button flex-1 flex items-center justify-center gap-2"
+                                    >
+                                        <ExternalLink className="w-5 h-5" />
+                                        Verify Certificate
+                                    </a>
+                                )}
                             </div>
                         </div>
                     </div>
