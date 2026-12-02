@@ -1,5 +1,5 @@
 import React from 'react'
-import { Linkedin, Mail, MapPin, Phone, Send, Loader } from "lucide-react"
+import { Download, Linkedin, Mail, MapPin, Phone, Send, Loader } from "lucide-react"
 import { siFacebook, siGithub, siMedium } from 'simple-icons'
 import { cn } from '@/lib/utils'
 import { useToast } from "@/hooks/use-toast";
@@ -119,6 +119,17 @@ const ContactSection = ({ isDialog = false }) => {
                                     </a>
                                 </div>
                             </div>
+                        </div>
+
+                        <div className="pt-2">
+                            <a
+                                href="/contact.vcf"
+                                download="Nirmal_Perera.vcf"
+                                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-primary/40 bg-primary/10 font-semibold text-primary text-sm transition-all duration-300 hover:bg-primary/20"
+                            >
+                                <Download size={16} />
+                                <span>Save Contact</span>
+                            </a>
                         </div>
 
                         <div className='pt-8'>
