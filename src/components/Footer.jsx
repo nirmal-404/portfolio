@@ -31,9 +31,9 @@ const footerLinks = [
   { label: 'About', to: '/#about' },
   { label: 'Skills', to: '/#skills' },
   { label: 'Projects', to: '/#projects' },
-  { label: 'Services', to: '/#services' },
   { label: 'Education & Certificates', to: '/#education' },
   { label: 'Contact', to: '/#contact' },
+  { label: 'Freelance Services', to: '/business' },
 ];
 
 const Footer = () => {

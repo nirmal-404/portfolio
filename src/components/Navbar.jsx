@@ -3,7 +3,6 @@ import {
   User,
   Cpu,
   FolderKanban,
-  Layers,
   GraduationCap,
   Mail,
   ArrowUpRight,
@@ -20,7 +19,6 @@ const navItems = [
   { name: 'About', id: 'about', to: '/#about', anchor: 'about', icon: User },
   { name: 'Skills', id: 'skills', to: '/#skills', anchor: 'skills', icon: Cpu },
   { name: 'Projects', id: 'projects', to: '/#projects', anchor: 'projects', icon: FolderKanban },
-  { name: 'Services', id: 'services', to: '/#services', anchor: 'services', icon: Layers },
   {
     name: 'Education & Certificates',
     id: 'education',
@@ -156,6 +154,15 @@ export default function Navbar({ _view, onContact }) {
               <ArrowUpRight size={13} />
             </a> */}
 
+            <Link
+              to="/business"
+              className="hidden xl:inline-flex items-center gap-1 rounded-full border border-border/70 bg-background/60 px-3 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/45 hover:text-foreground whitespace-nowrap"
+              title="Visit Freelance Business Website"
+            >
+              <span>Freelance Services</span>
+              <ArrowUpRight size={12} aria-hidden="true" />
+            </Link>
+
             <ThemeToggle />
 
             <button onClick={onContact} type="button" className="contact-trigger">
@@ -191,6 +198,14 @@ export default function Navbar({ _view, onContact }) {
           >
             <div className="flex flex-col gap-1.5 text-left">
               {mobileLinks}
+              <Link
+                to="/business"
+                onClick={() => setMobileMenuOpen(false)}
+                className="mobile-nav-link mt-1 border-t border-border/50 pt-3 text-muted-foreground"
+              >
+                <ArrowUpRight size={16} aria-hidden="true" />
+                <span>Freelance Services</span>
+              </Link>
               <button
                 type="button"
                 onClick={() => {

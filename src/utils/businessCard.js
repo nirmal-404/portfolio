@@ -22,6 +22,7 @@ export function generateVCard(config) {
     `TITLE:${escapeVCardValue(identity.vcfTitle || identity.title)}`,
     `TEL;TYPE=CELL,VOICE:${contact.phoneDisplay}`,
     `EMAIL;TYPE=PREF,INTERNET:${contact.email}`,
+    `URL;TYPE=WORK:${contact.businessUrl || contact.portfolioUrl}`,
     `URL:${contact.portfolioUrl}`,
     'END:VCARD',
   ];

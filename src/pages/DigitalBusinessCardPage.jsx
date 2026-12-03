@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { businessCardConfig } from '@/data/businessCard';
+import { applyRouteSeo } from '@/utils/seo';
 import ProfileHeader from '@/components/card/ProfileHeader';
 import PrimaryActions from '@/components/card/PrimaryActions';
 import ContactInformation from '@/components/card/ContactInformation';
@@ -8,120 +9,10 @@ import SocialLinks from '@/components/card/SocialLinks';
 import ShareCardButton from '@/components/card/ShareCardButton';
 import CardFooter from '@/components/card/CardFooter';
 
-function upsertHeadTag(selector, createTag, attrName, value) {
-  const existing = document.head.querySelector(selector);
-  const el = existing || createTag();
-  const prevValue = el.getAttribute(attrName);
-
-  if (!existing) {
-    document.head.appendChild(el);
-  }
-  el.setAttribute(attrName, value);
-
-  return () => {
-    if (!existing) {
-      el.remove();
-    } else if (prevValue !== null) {
-      el.setAttribute(attrName, prevValue);
-    }
-  };
-}
-
 export default function DigitalBusinessCardPage() {
   useEffect(() => {
-    const { seo } = businessCardConfig;
-    const prevTitle = document.title;
-    document.title = seo.title;
-
-    const cleanups = [
-      upsertHeadTag(
-        'meta[name="description"]',
-        () => {
-          const meta = document.createElement('meta');
-          meta.setAttribute('name', 'description');
-          return meta;
-        },
-        'content',
-        seo.description
-      ),
-      upsertHeadTag(
-        'meta[property="og:title"]',
-        () => {
-          const meta = document.createElement('meta');
-          meta.setAttribute('property', 'og:title');
-          return meta;
-        },
-        'content',
-        seo.title
-      ),
-      upsertHeadTag(
-        'meta[property="og:description"]',
-        () => {
-          const meta = document.createElement('meta');
-          meta.setAttribute('property', 'og:description');
-          return meta;
-        },
-        'content',
-        seo.description
-      ),
-      upsertHeadTag(
-        'meta[property="og:url"]',
-        () => {
-          const meta = document.createElement('meta');
-          meta.setAttribute('property', 'og:url');
-          return meta;
-        },
-        'content',
-        seo.url
-      ),
-      upsertHeadTag(
-        'meta[property="og:image"]',
-        () => {
-          const meta = document.createElement('meta');
-          meta.setAttribute('property', 'og:image');
-          return meta;
-        },
-        'content',
-        seo.image
-      ),
-      upsertHeadTag(
-        'meta[name="twitter:title"]',
-        () => {
-          const meta = document.createElement('meta');
-          meta.setAttribute('name', 'twitter:title');
-          return meta;
-        },
-        'content',
-        seo.title
-      ),
-      upsertHeadTag(
-        'meta[name="twitter:description"]',
-        () => {
-          const meta = document.createElement('meta');
-          meta.setAttribute('name', 'twitter:description');
-          return meta;
-        },
-        'content',
-        seo.description
-      ),
-      upsertHeadTag(
-        'link[rel="canonical"]',
-        () => {
-          const link = document.createElement('link');
-          link.setAttribute('rel', 'canonical');
-          return link;
-        },
-        'href',
-        seo.url
-      ),
-    ];
-
     window.scrollTo({ top: 0, behavior: 'instant' });
-
-    return () => {
-      document.title = prevTitle;
-      cleanups.forEach((restore) => restore());
-    };
+    return applyRouteSeo(businessCardConfig.seo);
   }, []);
 
   return (
@@ -142,7 +33,10 @@ export default function DigitalBusinessCardPage() {
           <ProfileHeader identity={businessCardConfig.identity} />
           <PrimaryActions config={businessCardConfig} />
           <ContactInformation contact={businessCardConfig.contact} />
-          <ServicesSection servicesSection={businessCardConfig.servicesSection} />
+          <ServicesSection
+            servicesSection={businessCardConfig.servicesSection}
+            contact={businessCardConfig.contact}
+          />
           <SocialLinks links={businessCardConfig.socialLinks} />
           <ShareCardButton config={businessCardConfig} />
           <CardFooter footer={businessCardConfig.footer} />

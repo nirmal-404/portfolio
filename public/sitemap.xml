@@ -5,4 +5,24 @@
     <lastmod>2025-06-08</lastmod>
     <priority>1.00</priority>
   </url>
+  <url>
+    <loc>https://nirmalperera.me/business</loc>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://nirmalperera.me/business/services</loc>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nirmalperera.me/business/work</loc>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nirmalperera.me/business/about</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://nirmalperera.me/business/contact</loc>
+    <priority>0.80</priority>
+  </url>
 </urlset>

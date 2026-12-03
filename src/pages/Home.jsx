@@ -10,7 +10,6 @@ import EducationSection from '@/components/EducationSection';
 import ExperienceSection from '@/components/ExperienceSection';
 import ProjectsSection from '@/components/ProjectsSection';
 import CertificationsSection from '@/components/CertificationsSection';
-import ServicesSection from '@/components/ServicesSection';
 import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
 
@@ -101,7 +100,6 @@ export function HomePage() {
       <ExperienceSection />
       <SkillsSection />
       <ProjectsSection featured />
-      <ServicesSection onContact={onContact} />
       <EducationSection />
       <CertificationsSection />
       <ContactSection />

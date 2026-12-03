@@ -1,5 +1,6 @@
-import { Briefcase, Code2, Layers, ArrowRight } from 'lucide-react';
+import { Briefcase, Code2, Layers, ArrowRight, ArrowUpRight } from 'lucide-react';
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
 const pillars = [
@@ -77,12 +78,13 @@ const AboutSection = ({ onContact }) => {
                 <span>Let&apos;s Connect</span>
                 <ArrowRight size={16} />
               </a>
-              <a
-                href="#services"
+              <Link
+                to="/business/services"
                 className="px-5 py-3 rounded-xl border border-[#08C5EE]/40 bg-[#08C5EE]/10 text-primary hover:bg-[#08C5EE]/20 transition-colors duration-300 inline-flex items-center justify-center gap-1.5 text-sm font-semibold"
               >
-                View Services
-              </a>
+                <span>Freelance Services</span>
+                <ArrowUpRight size={15} aria-hidden="true" />
+              </Link>
             </div>
           </div>
 

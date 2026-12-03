@@ -1,0 +1,80 @@
+/*
+ * Scoped helpers for the /business freelance experience.
+ * Inherits the core theme tokens, palette (#061A3B / #030D20 / #0875F5 / #08C5EE / #F7F9FC),
+ * and typography (Space Grotesk & DM Mono) from src/index.css.
+ */
+.business-experience {
+  position: relative;
+  min-height: 100vh;
+  text-align: left;
+}
+
+.business-experience section {
+  scroll-margin-top: 6rem;
+}
+
+.biz-container {
+  width: 100%;
+  max-width: 74rem;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .biz-container {
+    padding-inline: 2rem;
+  }
+}
+
+.biz-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.35rem;
+  border-radius: 0.75rem;
+  border: 1px solid hsl(191 94% 48% / 0.42);
+  background: hsl(191 94% 48% / 0.1);
+  color: hsl(var(--primary));
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.biz-btn-secondary:hover {
+  background: hsl(191 94% 48% / 0.2);
+  border-color: hsl(191 94% 48% / 0.75);
+  transform: translateY(-1px);
+}
+
+.biz-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid hsl(212 94% 50% / 0.25);
+  background: hsl(var(--background) / 0.7);
+  padding: 0.75rem 1rem;
+  font-size: 0.9375rem;
+  color: hsl(var(--foreground));
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.biz-input::placeholder {
+  color: hsl(var(--muted-foreground) / 0.65);
+}
+
+.biz-input:focus {
+  outline: none;
+  border-color: #08c5ee;
+  box-shadow: 0 0 0 3px hsl(191 94% 48% / 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .business-experience *,
+  .business-experience *::before,
+  .business-experience *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

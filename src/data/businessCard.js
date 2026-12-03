@@ -4,28 +4,33 @@ export const businessCardConfig = {
     firstName: 'Nirmal',
     lastName: 'Perera',
     fullName: 'Nirmal Perera',
-    title: 'Software Developer | Full-Stack Developer',
-    vcfTitle: 'Software Developer',
+    title: 'Independent Web Developer | Full-Stack Developer',
+    vcfTitle: 'Independent Web Developer',
     tagline:
-      'Building modern digital experiences, custom software applications and intelligent business solutions.',
+      'Building modern websites, custom software applications, and intelligent business solutions.',
     profileImage: null,
   },
   contact: {
     email: 'nirmalperera2509@gmail.com',
     phoneDisplay: '+94 75 890 8057',
     phoneHref: '+94758908057',
-    portfolioUrl: 'https://nirmal.is-a.dev',
-    cardUrl: 'https://nirmal.is-a.dev/card',
+    businessUrl: 'https://nirmalperera.me/business',
+    businessPath: '/business',
+    businessServicesPath: '/business/services',
+    businessContactPath: '/business/contact',
+    portfolioUrl: 'https://nirmalperera.me',
+    portfolioPath: '/',
+    cardUrl: 'https://nirmalperera.me/card',
     vcfFileName: 'Nirmal-Perera.vcf',
   },
   servicesSection: {
     heading: 'What I Do',
     description:
-      'I help individuals and businesses transform their ideas into practical digital solutions through software development, modern web technologies and creative design.',
+      'I help businesses and founders transform ideas into practical digital solutions through modern websites, custom software, automation, and design.',
     items: [
       {
         id: 'websites',
-        title: 'Portfolio & Business Websites',
+        title: 'Portfolio and Business Websites',
         icon: 'globe',
       },
       {
@@ -35,7 +40,7 @@ export const businessCardConfig = {
       },
       {
         id: 'design',
-        title: 'Social Media Posts & Graphic Design',
+        title: 'Social Media Design & Graphic Design',
         icon: 'pen',
       },
       {
@@ -79,8 +84,8 @@ export const businessCardConfig = {
   seo: {
     title: 'Nirmal Perera | Digital Business Card',
     description:
-      'Connect with Nirmal Perera, Software Developer. Save contact information, explore software development services and visit his professional portfolio.',
-    url: 'https://nirmal.is-a.dev/card',
-    image: 'https://nirmal.is-a.dev/og-image.png',
+      'Connect with Nirmal Perera, Independent Web Developer. Save contact details, explore freelance web services at /business, or visit his personal developer portfolio.',
+    url: 'https://nirmalperera.me/card',
+    image: 'https://nirmalperera.me/og-image.png',
   },
 };
