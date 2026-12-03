@@ -10,6 +10,19 @@ export function escapeVCardValue(value = '') {
 }
 
 /**
+ * Fold long vCard 3.0 lines at 75 octets per RFC 2426.
+ */
+export function foldVCardLine(line = '') {
+  if (line.length <= 75) return line;
+
+  const chunks = [line.slice(0, 75)];
+  for (let i = 75; i < line.length; i += 74) {
+    chunks.push(` ${line.slice(i, i + 74)}`);
+  }
+  return chunks.join('\r\n');
+}
+
+/**
  * Generate a cross-platform vCard 3.0 string compatible with Android, iOS, and desktop apps.
  */
 export function generateVCard(config) {
@@ -24,8 +37,14 @@ export function generateVCard(config) {
     `EMAIL;TYPE=PREF,INTERNET:${contact.email}`,
     `URL;TYPE=WORK:${contact.businessUrl || contact.portfolioUrl}`,
     `URL:${contact.portfolioUrl}`,
-    'END:VCARD',
   ];
+
+  if (identity.vcfPhoto?.base64) {
+    const photoType = (identity.vcfPhoto.type || 'JPEG').toUpperCase();
+    lines.push(foldVCardLine(`PHOTO;ENCODING=b;TYPE=${photoType}:${identity.vcfPhoto.base64}`));
+  }
+
+  lines.push('END:VCARD');
 
   return `${lines.join('\r\n')}\r\n`;
 }

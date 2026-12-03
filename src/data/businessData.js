@@ -10,7 +10,7 @@ export const businessIdentity = {
   phoneHref: 'tel:+94758908057',
   linkedin: 'https://www.linkedin.com/in/nirmal-perera-65446b252/',
   github: 'https://github.com/nirmal-404',
-  baseUrl: 'https://nirmalperera.me',
+  baseUrl: 'https://nirmal.is-a.dev',
 };
 
 export const businessNavLinks = [
@@ -26,31 +26,31 @@ export const businessSeoByRoute = {
     title: 'Nirmal Perera — Independent Web Developer',
     description:
       'Building modern websites that help businesses grow. Portfolio & business websites, custom web applications, graphic design, AI solutions, automation, and cloud integrations.',
-    url: 'https://nirmalperera.me/business',
+    url: 'https://nirmal.is-a.dev/business',
   },
   services: {
     title: 'Services | Nirmal Perera — Independent Web Developer',
     description:
       'Portfolio and business websites, landing pages, website redesigns, custom software, graphic design, AI-powered solutions, automation, and cloud integrations.',
-    url: 'https://nirmalperera.me/business/services',
+    url: 'https://nirmal.is-a.dev/business/services',
   },
   work: {
     title: 'Selected Work | Nirmal Perera — Independent Web Developer',
     description:
       'Explore business-oriented concept projects and live web applications designed to help companies present clearly and grow.',
-    url: 'https://nirmalperera.me/business/work',
+    url: 'https://nirmal.is-a.dev/business/work',
   },
   about: {
     title: 'About | Nirmal Perera — Independent Web Developer',
     description:
       'Learn how Nirmal Perera partners directly with businesses worldwide to design and build modern websites, software applications, and cloud-ready solutions.',
-    url: 'https://nirmalperera.me/business/about',
+    url: 'https://nirmal.is-a.dev/business/about',
   },
   contact: {
     title: 'Start a Project | Nirmal Perera — Independent Web Developer',
     description:
       'Have a website, redesign, or custom software project in mind? Send a project enquiry to Nirmal Perera and receive a clear response within 24 hours.',
-    url: 'https://nirmalperera.me/business/contact',
+    url: 'https://nirmal.is-a.dev/business/contact',
   },
 };
 

@@ -1,3 +1,5 @@
+import { portraitVcfPhoto } from './cardPhoto.js';
+
 export const businessCardConfig = {
   identity: {
     monogram: 'NP',
@@ -8,19 +10,20 @@ export const businessCardConfig = {
     vcfTitle: 'Independent Web Developer',
     tagline:
       'Building modern websites, custom software applications, and intelligent business solutions.',
-    profileImage: null,
+    profileImage: '/Portrait.png',
+    vcfPhoto: portraitVcfPhoto,
   },
   contact: {
     email: 'nirmalperera2509@gmail.com',
     phoneDisplay: '+94 75 890 8057',
     phoneHref: '+94758908057',
-    businessUrl: 'https://nirmalperera.me/business',
+    businessUrl: 'https://nirmal.is-a.dev/business',
     businessPath: '/business',
     businessServicesPath: '/business/services',
     businessContactPath: '/business/contact',
-    portfolioUrl: 'https://nirmalperera.me',
+    portfolioUrl: 'https://nirmal.is-a.dev',
     portfolioPath: '/',
-    cardUrl: 'https://nirmalperera.me/card',
+    cardUrl: 'https://nirmal.is-a.dev/card',
     vcfFileName: 'Nirmal-Perera.vcf',
   },
   servicesSection: {
@@ -85,7 +88,7 @@ export const businessCardConfig = {
     title: 'Nirmal Perera | Digital Business Card',
     description:
       'Connect with Nirmal Perera, Independent Web Developer. Save contact details, explore freelance web services at /business, or visit his personal developer portfolio.',
-    url: 'https://nirmalperera.me/card',
-    image: 'https://nirmalperera.me/og-image.png',
+    url: 'https://nirmal.is-a.dev/card',
+    image: 'https://nirmal.is-a.dev/og-image.png',
   },
 };
