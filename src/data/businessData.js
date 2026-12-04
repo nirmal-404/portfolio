@@ -194,48 +194,97 @@ export const businessProcessSteps = [
 
 export const businessProjects = [
   {
-    id: 'northstar-advisory',
-    title: 'Northstar Advisory',
+    id: 'greenscape',
+    title: 'GreenScape Landscaping',
     category: 'Portfolio and Business Websites',
     badge: 'Concept Project',
     isConcept: true,
     year: 'Concept · 2026',
     summary:
-      'A calm, authoritative corporate website concept for a boutique financial and operations consultancy serving international founders.',
+      'A modern business website concept for a professional landscaping and garden design company, showcasing outdoor transformations and property maintenance services.',
     objective:
-      'Replace generic consultancy clutter with a structured layout that communicates credibility, practice areas, and a low-friction consultation flow.',
+      'Create a strong digital presence for a landscaping business that communicates service quality, showcases completed projects, and generates customer enquiries.',
     solution:
-      'Structured a multi-page layout with scannable service matrices, leadership profiles, and a scoped enquiry workflow designed for executive visitors.',
-    deliverables: ['Brand UI System', 'Practice Area Architecture', 'Consultation Booking Flow'],
-    stack: ['React', 'Tailwind CSS', 'TypeScript', 'SEO Metadata'],
+      'Designed a responsive business website with an image-focused hero section, landscaping service categories, project showcases, customer testimonials, and clear enquiry pathways.',
+    deliverables: [
+      'Business Website Design',
+      'Landscaping Services Showcase',
+      'Project Gallery',
+      'Customer Enquiry Flow',
+    ],
+    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
     previewTheme: {
-      tag: 'B2B Advisory',
-      mockupTitle: 'Strategic clarity for growing enterprises.',
-      mockupRows: ['Practice Overview', 'Advisory Retainers', 'Executive Briefings'],
+      tag: 'Landscaping & Garden Design',
+      mockupTitle: 'Transforming outdoor spaces into something extraordinary.',
+      mockupRows: [
+        'Landscape Design',
+        'Garden Maintenance',
+        'Outdoor Transformations',
+      ],
     },
-    liveUrl: null,
+    liveUrl: 'https://pure-space-iota.vercel.app/',
   },
   {
-    id: 'kinetix-cloud',
-    title: 'Kinetix Cloud Platform',
+    id: 'purespace',
+    title: 'PureSpace Cleaning Services',
     category: 'Portfolio and Business Websites',
     badge: 'Concept Project',
     isConcept: true,
     year: 'Concept · 2026',
     summary:
-      'A high-contrast SaaS product launch landing page concept focused on clear feature storytelling, transparent tier comparison, and demo requests.',
+      'A professional website concept for a residential and commercial cleaning company, designed to communicate reliability, service quality, and convenience.',
     objective:
-      'Help technical buyers understand a developer workflow platform within seconds without heavy clutter slowing down the page.',
+      'Help customers quickly understand available cleaning services, build trust in the business, and request cleaning appointments through a straightforward digital experience.',
     solution:
-      'Designed an intentional hero with interactive feature tabs, concise product specification blocks, and a clean demo request flow.',
-    deliverables: ['Product Landing Page', 'Pricing Comparison UI', 'Demo Enquiry Form'],
-    stack: ['Next.js', 'React', 'Framer Motion', 'Tailwind CSS'],
+      'Created a clean, modern website with dedicated service sections, service highlights, customer testimonials, and an intuitive quotation and enquiry flow.',
+    deliverables: [
+      'Business Website Design',
+      'Cleaning Services Showcase',
+      'Quotation Request Flow',
+      'Responsive UI System',
+    ],
+    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
     previewTheme: {
-      tag: 'SaaS Launch',
-      mockupTitle: 'Ship operational workflows without the overhead.',
-      mockupRows: ['99.9% Uptime Architecture', 'Role-Based Access', 'API Webhooks'],
+      tag: 'Residential & Commercial Cleaning',
+      mockupTitle: 'A cleaner space. A better everyday experience.',
+      mockupRows: [
+        'Residential Cleaning',
+        'Commercial Cleaning',
+        'Deep Cleaning Services',
+      ],
     },
-    liveUrl: null,
+    liveUrl: 'https://green-scape-hazel.vercel.app/',
+  },
+  {
+    id: 'buildcraft',
+    title: 'BuildCraft Construction',
+    category: 'Portfolio and Business Websites',
+    badge: 'Concept Project',
+    isConcept: true,
+    year: 'Concept · 2026',
+    summary:
+      'A modern corporate website concept for a construction and home renovation business, highlighting completed projects, construction capabilities, and professional services.',
+    objective:
+      'Establish a credible online presence that allows potential customers to explore construction services, review project work, and submit renovation or construction enquiries.',
+    solution:
+      'Developed a responsive website concept featuring project portfolios, construction service categories, visual case studies, and structured customer enquiry pathways.',
+    deliverables: [
+      'Corporate Website Design',
+      'Construction Services Showcase',
+      'Project Portfolio',
+      'Customer Enquiry Flow',
+    ],
+    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+    previewTheme: {
+      tag: 'Construction & Home Renovation',
+      mockupTitle: 'Building better spaces. Creating lasting value.',
+      mockupRows: [
+        'Residential Construction',
+        'Home Renovations',
+        'Interior Transformations',
+      ],
+    },
+    liveUrl: 'https://build-craft-ivory.vercel.app/',
   },
   {
     id: 'ncr-solutions',
@@ -245,65 +294,31 @@ export const businessProjects = [
     isConcept: false,
     year: 'Production',
     summary:
-      'Production web presence and operational digital project showcase built for business software and automation solutions.',
+      'A production business website showcasing custom software development, business solutions, and digital automation services.',
     objective:
-      'Establish a clean online storefront for business software services with direct project showcases and straightforward contact pathways.',
+      'Establish a professional online presence for NCR Solutions, presenting its software capabilities, business services, and project offerings through a clear and accessible digital platform.',
     solution:
-      'Built a fast, responsive React application deployed on Vercel featuring structured solution cards and mobile-first navigation.',
-    deliverables: ['Responsive Web App', 'Solutions Showcase', 'Cloud Deployment'],
+      'Built a responsive React application deployed on Vercel, featuring structured solution showcases, professional business presentation, and mobile-first navigation.',
+    deliverables: [
+      'Responsive Business Website',
+      'Solutions Showcase',
+      'Project Presentation',
+      'Cloud Deployment',
+    ],
     stack: ['React', 'Tailwind CSS', 'Vercel'],
     previewTheme: {
       tag: 'Business Systems',
       mockupTitle: 'Practical software & automation for operations.',
-      mockupRows: ['Custom Web Apps', 'Business Workflows', 'Cloud Hosting'],
+      mockupRows: [
+        'Custom Web Applications',
+        'Business Workflows',
+        'Software & Automation',
+      ],
     },
     liveUrl: 'https://ncrsolutions.vercel.app',
   },
-  {
-    id: 'atelier-forma',
-    title: 'Atelier Forma',
-    category: 'Portfolio and Business Websites',
-    badge: 'Concept Project',
-    isConcept: true,
-    year: 'Concept · 2026',
-    summary:
-      'A minimal portfolio and website redesign concept for an independent architectural and interior design studio.',
-    objective:
-      'Modernize a slow, image-heavy legacy site into an accessible, fast-loading showcase where residential and commercial briefs stand out.',
-    solution:
-      'Created generous whitespace-driven project grids, crisp typographic hierarchy, and a guided project-brief intake form.',
-    deliverables: ['Redesign Concept', 'Project Case Study Layout', 'Responsive Grid System'],
-    stack: ['React', 'Responsive Grid', 'Accessible UI'],
-    previewTheme: {
-      tag: 'Studio Redesign',
-      mockupTitle: 'Thoughtful spaces shaped by light and proportion.',
-      mockupRows: ['Residential Spaces', 'Commercial Interiors', 'Design Consultation'],
-    },
-    liveUrl: null,
-  },
-  {
-    id: 'meridian-clinic',
-    title: 'Meridian Dental & Care',
-    category: 'Business Solutions & Automation',
-    badge: 'Concept Project',
-    isConcept: true,
-    year: 'Concept · 2026',
-    summary:
-      'A calm, patient-friendly clinic website and booking workflow concept featuring treatment guides, practitioner profiles, and mobile appointment requests.',
-    objective:
-      'Make finding treatments, hours, and booking an appointment effortless for patients on mobile devices.',
-    solution:
-      'Organized treatments by patient need with accessible contrast ratios, clear location/hours cards, and an intuitive appointment request form.',
-    deliverables: ['Patient-First IA', 'Treatment Directory', 'Appointment Request UI'],
-    stack: ['React', 'Tailwind CSS', 'WCAG AA Contrast'],
-    previewTheme: {
-      tag: 'Healthcare Web',
-      mockupTitle: 'Modern dental care designed around patient comfort.',
-      mockupRows: ['General & Preventive', 'Practitioner Profiles', 'Book Appointment'],
-    },
-    liveUrl: null,
-  },
 ];
+
 
 export const businessPrinciples = [
   {
