@@ -192,6 +192,7 @@ export const businessProcessSteps = [
   },
 ];
 
+
 export const businessProjects = [
   {
     id: 'greenscape',
@@ -200,30 +201,42 @@ export const businessProjects = [
     badge: 'Concept Project',
     isConcept: true,
     year: 'Concept · 2026',
+
+    imageUrl:
+      '/projects/business/green-scape-hazel.vercel.app_.png',
+
     summary:
       'A modern business website concept for a professional landscaping and garden design company, showcasing outdoor transformations and property maintenance services.',
+
     objective:
       'Create a strong digital presence for a landscaping business that communicates service quality, showcases completed projects, and generates customer enquiries.',
+
     solution:
       'Designed a responsive business website with an image-focused hero section, landscaping service categories, project showcases, customer testimonials, and clear enquiry pathways.',
+
     deliverables: [
       'Business Website Design',
       'Landscaping Services Showcase',
       'Project Gallery',
       'Customer Enquiry Flow',
     ],
+
     stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+
     previewTheme: {
       tag: 'Landscaping & Garden Design',
-      mockupTitle: 'Transforming outdoor spaces into something extraordinary.',
+      mockupTitle:
+        'Transforming outdoor spaces into something extraordinary.',
       mockupRows: [
         'Landscape Design',
         'Garden Maintenance',
         'Outdoor Transformations',
       ],
     },
-    liveUrl: 'https://pure-space-iota.vercel.app/',
+
+    liveUrl: 'https://green-scape-hazel.vercel.app/',
   },
+
   {
     id: 'purespace',
     title: 'PureSpace Cleaning Services',
@@ -231,30 +244,42 @@ export const businessProjects = [
     badge: 'Concept Project',
     isConcept: true,
     year: 'Concept · 2026',
+
+    imageUrl:
+      '/projects/business/pure-space-iota.vercel.app_.png',
+
     summary:
       'A professional website concept for a residential and commercial cleaning company, designed to communicate reliability, service quality, and convenience.',
+
     objective:
       'Help customers quickly understand available cleaning services, build trust in the business, and request cleaning appointments through a straightforward digital experience.',
+
     solution:
       'Created a clean, modern website with dedicated service sections, service highlights, customer testimonials, and an intuitive quotation and enquiry flow.',
+
     deliverables: [
       'Business Website Design',
       'Cleaning Services Showcase',
       'Quotation Request Flow',
       'Responsive UI System',
     ],
+
     stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+
     previewTheme: {
       tag: 'Residential & Commercial Cleaning',
-      mockupTitle: 'A cleaner space. A better everyday experience.',
+      mockupTitle:
+        'A cleaner space. A better everyday experience.',
       mockupRows: [
         'Residential Cleaning',
         'Commercial Cleaning',
         'Deep Cleaning Services',
       ],
     },
-    liveUrl: 'https://green-scape-hazel.vercel.app/',
+
+    liveUrl: 'https://pure-space-iota.vercel.app/',
   },
+
   {
     id: 'buildcraft',
     title: 'BuildCraft Construction',
@@ -262,30 +287,42 @@ export const businessProjects = [
     badge: 'Concept Project',
     isConcept: true,
     year: 'Concept · 2026',
+
+    imageUrl:
+      '/projects/business/build-craft-ivory.vercel.app_.png',
+
     summary:
       'A modern corporate website concept for a construction and home renovation business, highlighting completed projects, construction capabilities, and professional services.',
+
     objective:
       'Establish a credible online presence that allows potential customers to explore construction services, review project work, and submit renovation or construction enquiries.',
+
     solution:
       'Developed a responsive website concept featuring project portfolios, construction service categories, visual case studies, and structured customer enquiry pathways.',
+
     deliverables: [
       'Corporate Website Design',
       'Construction Services Showcase',
       'Project Portfolio',
       'Customer Enquiry Flow',
     ],
+
     stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+
     previewTheme: {
       tag: 'Construction & Home Renovation',
-      mockupTitle: 'Building better spaces. Creating lasting value.',
+      mockupTitle:
+        'Building better spaces. Creating lasting value.',
       mockupRows: [
         'Residential Construction',
         'Home Renovations',
         'Interior Transformations',
       ],
     },
+
     liveUrl: 'https://build-craft-ivory.vercel.app/',
   },
+
   {
     id: 'ncr-solutions',
     title: 'NCR Solutions',
@@ -293,32 +330,42 @@ export const businessProjects = [
     badge: 'Live Showcase',
     isConcept: false,
     year: 'Production',
+
+    imageUrl:
+      '/projects/business/ncrsolutions.vercel.app_.png',
+
     summary:
       'A production business website showcasing custom software development, business solutions, and digital automation services.',
+
     objective:
       'Establish a professional online presence for NCR Solutions, presenting its software capabilities, business services, and project offerings through a clear and accessible digital platform.',
+
     solution:
       'Built a responsive React application deployed on Vercel, featuring structured solution showcases, professional business presentation, and mobile-first navigation.',
+
     deliverables: [
       'Responsive Business Website',
       'Solutions Showcase',
       'Project Presentation',
       'Cloud Deployment',
     ],
+
     stack: ['React', 'Tailwind CSS', 'Vercel'],
+
     previewTheme: {
       tag: 'Business Systems',
-      mockupTitle: 'Practical software & automation for operations.',
+      mockupTitle:
+        'Practical software & automation for operations.',
       mockupRows: [
         'Custom Web Applications',
         'Business Workflows',
         'Software & Automation',
       ],
     },
-    liveUrl: 'https://ncrsolutions.vercel.app',
+
+    liveUrl: 'https://ncrsolutions.vercel.app/',
   },
 ];
-
 
 export const businessPrinciples = [
   {
