@@ -324,6 +324,49 @@ export const businessProjects = [
   },
 
   {
+    id: 'sahana-woodworks',
+    title: 'Sahana Woodworks',
+    category: 'Portfolio and Business Websites',
+    badge: 'Concept Project',
+    isConcept: true,
+    year: 'Concept · 2026',
+
+    imageUrl:
+      '/projects/business/wood-craft-flax.vercel.app_.png',
+
+    summary:
+      'A refined furniture and woodworking website concept for a Sri Lankan brand, showcasing thoughtful wooden pieces for everyday living.',
+
+    objective:
+      'Present Sahana Woodworks as a premium local furniture maker and help visitors explore collections, understand the brand story, and make enquiries.',
+
+    solution:
+      'Created a warm, image-led website concept with elegant typography, curated furniture collections, brand storytelling, and clear paths for customers to browse and contact the business.',
+
+    deliverables: [
+      'Furniture Business Website',
+      'Product Collection Showcase',
+      'Brand Storytelling',
+      'Customer Enquiry Flow',
+    ],
+
+    stack: ['React', 'TypeScript', 'Tailwind CSS'],
+
+    previewTheme: {
+      tag: 'Furniture & Woodworking',
+      mockupTitle:
+        'Thoughtful wooden furniture for the way we live.',
+      mockupRows: [
+        'Living Room Furniture',
+        'Handcrafted Wood Pieces',
+        'Made with care in Sri Lanka',
+      ],
+    },
+
+    liveUrl: 'https://wood-craft-flax.vercel.app/',
+  },
+
+  {
     id: 'ncr-solutions',
     title: 'NCR Solutions',
     category: 'Custom Software & Web Applications',
