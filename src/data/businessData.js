@@ -367,6 +367,146 @@ export const businessProjects = [
   },
 
   {
+    id: 'freightways-lanka',
+    title: 'Freightways Lanka',
+    category: 'Logistics Company',
+    badge: 'Concept Project',
+    isConcept: true,
+    year: 'Concept · 2026',
+
+    summary:
+      'A business website concept for a logistics company, presenting freight services and helping customers connect with the team.',
+
+    objective:
+      'Give Freightways Lanka a clear online presence where prospective customers can understand its logistics offering and make enquiries.',
+
+    solution:
+      'Created a responsive logistics website concept with company and service information, supported by clear navigation and enquiry pathways.',
+
+    deliverables: [
+      'Logistics Business Website',
+      'Service Information',
+      'Responsive Layout',
+      'Customer Enquiry Flow',
+    ],
+
+    stack: [],
+
+    previewTheme: {
+      tag: 'Freight & Logistics',
+      mockupTitle: 'Moving your business forward.',
+      mockupRows: ['Freight Services', 'Logistics Solutions', 'Customer Enquiries'],
+    },
+
+    liveUrl: 'https://freightways-lanka-website.vercel.app/',
+  },
+
+  {
+    id: 'new-look-furniture',
+    title: 'New Look Furniture',
+    category: 'Furniture Store',
+    badge: 'Concept Project',
+    isConcept: true,
+    year: 'Concept · 2026',
+
+    summary:
+      'A furniture store website concept designed to present products and make it easy for customers to explore the collection.',
+
+    objective:
+      'Help New Look Furniture showcase its products online and guide shoppers from browsing to contacting the store.',
+
+    solution:
+      'Designed a responsive retail website concept with product-focused presentation, collection browsing, and clear customer contact paths.',
+
+    deliverables: [
+      'Furniture Store Website',
+      'Product Collection Showcase',
+      'Responsive Layout',
+      'Customer Contact Flow',
+    ],
+
+    stack: [],
+
+    previewTheme: {
+      tag: 'Furniture & Home Living',
+      mockupTitle: 'Find the right pieces for your home.',
+      mockupRows: ['Furniture Collection', 'Product Browsing', 'Store Enquiries'],
+    },
+
+    liveUrl: 'https://new-look-furniture-website.vercel.app/',
+  },
+
+  {
+    id: 'grand-canyon-reception-hall',
+    title: 'Grand Canyon Reception Hall',
+    category: 'Reception Hall',
+    badge: 'Concept Project',
+    isConcept: true,
+    year: 'Concept · 2026',
+
+    summary:
+      'A reception hall website concept for presenting the venue and helping visitors explore event options and make enquiries.',
+
+    objective:
+      'Showcase Grand Canyon as an event venue and make it straightforward for prospective clients to learn more and get in touch.',
+
+    solution:
+      'Created a responsive venue website concept with event-focused presentation, venue information, and clear booking enquiry pathways.',
+
+    deliverables: [
+      'Reception Hall Website',
+      'Venue Presentation',
+      'Event Information',
+      'Booking Enquiry Flow',
+    ],
+
+    stack: [],
+
+    previewTheme: {
+      tag: 'Events & Reception Venue',
+      mockupTitle: 'A memorable setting for every occasion.',
+      mockupRows: ['Venue Details', 'Event Options', 'Booking Enquiries'],
+    },
+
+    liveUrl: 'https://grand-canyon-portfolio.vercel.app/',
+  },
+
+  {
+    id: 'reflex-express',
+    title: 'Reflex Express',
+    category: 'Logistics Company',
+    badge: 'Concept Project',
+    isConcept: true,
+    year: 'Concept · 2026',
+
+    summary:
+      'A logistics company website concept presenting the business and its services through a clear, customer-focused experience.',
+
+    objective:
+      'Help Reflex Express explain its logistics offering and give customers a direct way to request information.',
+
+    solution:
+      'Designed a responsive company website concept with service-focused content, straightforward navigation, and customer enquiry pathways.',
+
+    deliverables: [
+      'Logistics Business Website',
+      'Service Information',
+      'Responsive Layout',
+      'Customer Enquiry Flow',
+    ],
+
+    stack: [],
+
+    previewTheme: {
+      tag: 'Express Logistics',
+      mockupTitle: 'Reliable delivery for every journey.',
+      mockupRows: ['Express Services', 'Logistics Solutions', 'Customer Enquiries'],
+    },
+
+    liveUrl: 'https://reflex-express-website.vercel.app/',
+  },
+
+  {
     id: 'ncr-solutions',
     title: 'NCR Solutions',
     category: 'Custom Software & Web Applications',
