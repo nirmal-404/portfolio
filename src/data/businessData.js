@@ -374,6 +374,8 @@ export const businessProjects = [
     isConcept: true,
     year: 'Concept · 2026',
 
+    imageUrl:
+      '/projects/business/wood-craft-flax.vercel.app_.png',
     summary:
       'A business website concept for a logistics company, presenting freight services and helping customers connect with the team.',
 
@@ -409,6 +411,8 @@ export const businessProjects = [
     isConcept: true,
     year: 'Concept · 2026',
 
+    imageUrl:
+      '/projects/business/wood-craft-flax.vercel.app_.png',
     summary:
       'A furniture store website concept designed to present products and make it easy for customers to explore the collection.',
 
@@ -444,6 +448,8 @@ export const businessProjects = [
     isConcept: true,
     year: 'Concept · 2026',
 
+    imageUrl:
+      '/projects/business/grand-canyon-portfolio.vercel.app_.png',
     summary:
       'A reception hall website concept for presenting the venue and helping visitors explore event options and make enquiries.',
 
@@ -478,6 +484,9 @@ export const businessProjects = [
     badge: 'Concept Project',
     isConcept: true,
     year: 'Concept · 2026',
+
+    imageUrl:
+      '/projects/business/wood-craft-flax.vercel.app_.png',
 
     summary:
       'A logistics company website concept presenting the business and its services through a clear, customer-focused experience.',
