@@ -375,7 +375,7 @@ export const businessProjects = [
     year: 'Concept · 2026',
 
     imageUrl:
-      '/projects/business/freightways-lanka-website.vercel.app',
+      '/projects/business/freightways-lanka-website.vercel.app_.png',
     summary:
       'A business website concept for a logistics company, presenting freight services and helping customers connect with the team.',
 
