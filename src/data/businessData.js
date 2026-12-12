@@ -375,7 +375,7 @@ export const businessProjects = [
     year: 'Concept · 2026',
 
     imageUrl:
-      '/projects/business/wood-craft-flax.vercel.app_.png',
+      '/projects/business/freightways-lanka-website.vercel.app',
     summary:
       'A business website concept for a logistics company, presenting freight services and helping customers connect with the team.',
 
@@ -412,7 +412,7 @@ export const businessProjects = [
     year: 'Concept · 2026',
 
     imageUrl:
-      '/projects/business/wood-craft-flax.vercel.app_.png',
+      '/projects/business/new-look-furniture-website.vercel.app_.png',
     summary:
       'A furniture store website concept designed to present products and make it easy for customers to explore the collection.',
 
